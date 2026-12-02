@@ -20453,3 +20453,1963 @@ having count(*) > 1
 21:12:39.164092 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7df45c26ea50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7df458039020>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7df458039180>]}
 21:12:39.164602 [debug] [MainThread]: Flushing usage events
 21:12:40.133708 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:21:23.861468 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d80c0993a10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d80c27d91d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d80bef97b10>]}
+
+
+============================== 22:21:23.907719 | ead53887-33ed-494d-87ff-17af6a9daee0 ==============================
+[0m22:21:23.907719 [info ] [MainThread]: Running with dbt=1.12.7
+[0m22:21:23.908636 [debug] [MainThread]: running dbt with arguments {'debug': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'no_print': 'None', 'log_path': '/workspaces/RekDat-Lab/dbt/logs', 'invocation_command': 'dbt run --profiles-dir .', 'version_check': 'True', 'use_experimental_parser': 'False', 'fail_fast': 'False', 'static_parser': 'True', 'printer_width': '80', 'quiet': 'False', 'write_json': 'True', 'log_format': 'default', 'indirect_selection': 'eager', 'warn_error': 'None', 'target_path': 'None', 'introspect': 'True', 'partial_parse': 'True', 'log_cache_events': 'False', 'use_colors': 'True', 'hints_enabled': 'True', 'send_anonymous_usage_stats': 'True', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': '.'}
+[0m22:21:24.312627 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'ead53887-33ed-494d-87ff-17af6a9daee0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d80ba2ca2c0>]}
+[0m22:21:24.440018 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'ead53887-33ed-494d-87ff-17af6a9daee0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d80bf1369c0>]}
+[0m22:21:24.444578 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m22:21:24.669173 [debug] [MainThread]: checksum: 32440183264042f6473e8c458ea3846c7eaf1882feef33a0ae42aafd9a4ecf74, vars: {}, profile: retail, target: dev, version: 1.12.7
+[0m22:21:24.872117 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m22:21:24.872760 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m22:21:24.873246 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m22:21:24.885333 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'ead53887-33ed-494d-87ff-17af6a9daee0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d80ba124b50>]}
+[0m22:21:25.167426 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/RekDat-Lab/dbt/target/manifest.json
+[0m22:21:25.170654 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/RekDat-Lab/dbt/target/semantic_manifest.json
+[0m22:21:25.190020 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/RekDat-Lab/dbt/target/osi_document.json
+[0m22:21:25.204061 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'ead53887-33ed-494d-87ff-17af6a9daee0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d80b9a814f0>]}
+[0m22:21:25.204874 [info ] [MainThread]: Found 12 models, 18 data tests, 3 sources, 513 macros
+[0m22:21:25.205591 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'ead53887-33ed-494d-87ff-17af6a9daee0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d80b9a96430>]}
+[0m22:21:25.209539 [info ] [MainThread]: 
+[0m22:21:25.210318 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m22:21:25.211181 [info ] [MainThread]: 
+[0m22:21:25.212753 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m22:21:25.225719 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_retail'
+[0m22:21:25.440607 [debug] [ThreadPool]: Using duckdb connection "list_retail"
+[0m22:21:25.441464 [debug] [ThreadPool]: On list_retail: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "connection_name": "list_retail"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"retail"'
+    
+  
+  
+[0m22:21:25.442441 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m22:21:25.551947 [debug] [ThreadPool]: SQL status: OK in 0.109 seconds
+[0m22:21:25.553544 [debug] [ThreadPool]: On list_retail: Close
+[0m22:21:25.555253 [debug] [ThreadPool]: Using duckdb connection "list_retail"
+[0m22:21:25.555772 [debug] [ThreadPool]: On list_retail: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "connection_name": "list_retail"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"retail"'
+    
+  
+  
+[0m22:21:25.556282 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m22:21:25.557505 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m22:21:25.558655 [debug] [ThreadPool]: On list_retail: Close
+[0m22:21:25.559604 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_retail, now create_retail_staging)
+[0m22:21:25.560237 [debug] [ThreadPool]: Creating schema "database: "retail"
+schema: "staging"
+"
+[0m22:21:25.567982 [debug] [ThreadPool]: Using duckdb connection "create_retail_staging"
+[0m22:21:25.568462 [debug] [ThreadPool]: On create_retail_staging: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "connection_name": "create_retail_staging"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='retail'
+        and type != 'duckdb'
+    
+  
+[0m22:21:25.568889 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m22:21:25.570246 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m22:21:25.571599 [debug] [ThreadPool]: Using duckdb connection "create_retail_staging"
+[0m22:21:25.573568 [debug] [ThreadPool]: On create_retail_staging: BEGIN
+[0m22:21:25.574273 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m22:21:25.575011 [debug] [ThreadPool]: Using duckdb connection "create_retail_staging"
+[0m22:21:25.575549 [debug] [ThreadPool]: On create_retail_staging: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "connection_name": "create_retail_staging"} */
+
+    
+    
+        create schema if not exists "retail"."staging"
+    
+[0m22:21:25.576285 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m22:21:25.577214 [debug] [ThreadPool]: On create_retail_staging: COMMIT
+[0m22:21:25.577752 [debug] [ThreadPool]: Using duckdb connection "create_retail_staging"
+[0m22:21:25.578229 [debug] [ThreadPool]: On create_retail_staging: COMMIT
+[0m22:21:25.578833 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m22:21:25.579298 [debug] [ThreadPool]: On create_retail_staging: Close
+[0m22:21:25.580048 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_retail_staging, now create_retail_dw)
+[0m22:21:25.580670 [debug] [ThreadPool]: Creating schema "database: "retail"
+schema: "dw"
+"
+[0m22:21:25.581744 [debug] [ThreadPool]: Using duckdb connection "create_retail_dw"
+[0m22:21:25.582215 [debug] [ThreadPool]: On create_retail_dw: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "connection_name": "create_retail_dw"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='retail'
+        and type != 'duckdb'
+    
+  
+[0m22:21:25.582621 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m22:21:25.583717 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m22:21:25.584870 [debug] [ThreadPool]: Using duckdb connection "create_retail_dw"
+[0m22:21:25.585330 [debug] [ThreadPool]: On create_retail_dw: BEGIN
+[0m22:21:25.585926 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m22:21:25.586383 [debug] [ThreadPool]: Using duckdb connection "create_retail_dw"
+[0m22:21:25.586819 [debug] [ThreadPool]: On create_retail_dw: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "connection_name": "create_retail_dw"} */
+
+    
+    
+        create schema if not exists "retail"."dw"
+    
+[0m22:21:25.587545 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m22:21:25.588453 [debug] [ThreadPool]: On create_retail_dw: COMMIT
+[0m22:21:25.588869 [debug] [ThreadPool]: Using duckdb connection "create_retail_dw"
+[0m22:21:25.589319 [debug] [ThreadPool]: On create_retail_dw: COMMIT
+[0m22:21:25.589921 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m22:21:25.590397 [debug] [ThreadPool]: On create_retail_dw: Close
+[0m22:21:25.593347 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_retail_dw, now list_retail_staging)
+[0m22:21:25.600767 [debug] [ThreadPool]: Using duckdb connection "list_retail_staging"
+[0m22:21:25.601324 [debug] [ThreadPool]: On list_retail_staging: BEGIN
+[0m22:21:25.601848 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m22:21:25.602723 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m22:21:25.603283 [debug] [ThreadPool]: Using duckdb connection "list_retail_staging"
+[0m22:21:25.604098 [debug] [ThreadPool]: On list_retail_staging: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "connection_name": "list_retail_staging"} */
+select
+      'retail' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'staging'
+    and lower(table_catalog) = 'retail'
+  
+[0m22:21:25.621663 [debug] [ThreadPool]: SQL status: OK in 0.017 seconds
+[0m22:21:25.623215 [debug] [ThreadPool]: On list_retail_staging: ROLLBACK
+[0m22:21:25.623859 [debug] [ThreadPool]: On list_retail_staging: Close
+[0m22:21:25.624714 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_retail_staging, now list_retail_dw)
+[0m22:21:25.627265 [debug] [ThreadPool]: Using duckdb connection "list_retail_dw"
+[0m22:21:25.627935 [debug] [ThreadPool]: On list_retail_dw: BEGIN
+[0m22:21:25.628657 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m22:21:25.629607 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m22:21:25.630332 [debug] [ThreadPool]: Using duckdb connection "list_retail_dw"
+[0m22:21:25.631064 [debug] [ThreadPool]: On list_retail_dw: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "connection_name": "list_retail_dw"} */
+select
+      'retail' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'dw'
+    and lower(table_catalog) = 'retail'
+  
+[0m22:21:25.634051 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m22:21:25.636868 [debug] [ThreadPool]: On list_retail_dw: ROLLBACK
+[0m22:21:25.637750 [debug] [ThreadPool]: On list_retail_dw: Close
+[0m22:21:25.641402 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'ead53887-33ed-494d-87ff-17af6a9daee0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d80b8fc4870>]}
+[0m22:21:25.642048 [debug] [MainThread]: Using duckdb connection "master"
+[0m22:21:25.642517 [debug] [MainThread]: On master: BEGIN
+[0m22:21:25.642957 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m22:21:25.643737 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m22:21:25.644223 [debug] [MainThread]: On master: COMMIT
+[0m22:21:25.644631 [debug] [MainThread]: Using duckdb connection "master"
+[0m22:21:25.645097 [debug] [MainThread]: On master: COMMIT
+[0m22:21:25.645773 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m22:21:25.646285 [debug] [MainThread]: On master: Close
+[0m22:21:25.649146 [debug] [Thread-1 (]: Began running node model.retail.stg_customers
+[0m22:21:25.649820 [info ] [Thread-1 (]: 1 of 12 START sql view model staging.stg_customers ............................. [RUN]
+[0m22:21:25.650592 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_retail_dw, now model.retail.stg_customers)
+[0m22:21:25.651142 [debug] [Thread-1 (]: Began compiling node model.retail.stg_customers
+[0m22:21:25.657492 [debug] [Thread-1 (]: Writing injected SQL for node "model.retail.stg_customers"
+[0m22:21:25.658823 [debug] [Thread-1 (]: Began executing node model.retail.stg_customers
+[0m22:21:25.660556 [debug] [Thread-1 (]: Using duckdb connection "model.retail.stg_customers"
+[0m22:21:25.661428 [debug] [Thread-1 (]: On model.retail.stg_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.stg_customers"} */
+select database_name, type from duckdb_databases()
+[0m22:21:25.662287 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:21:25.663829 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m22:21:25.666065 [debug] [Thread-1 (]: Using duckdb connection "model.retail.stg_customers"
+[0m22:21:25.666956 [debug] [Thread-1 (]: On model.retail.stg_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.stg_customers"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('retail')
+                      and lower(schema_name) = lower('staging')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m22:21:25.669183 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:25.713583 [debug] [Thread-1 (]: Writing runtime sql for node "model.retail.stg_customers"
+[0m22:21:25.714933 [debug] [Thread-1 (]: Using duckdb connection "model.retail.stg_customers"
+[0m22:21:25.715631 [debug] [Thread-1 (]: On model.retail.stg_customers: BEGIN
+[0m22:21:25.716848 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m22:21:25.717372 [debug] [Thread-1 (]: Using duckdb connection "model.retail.stg_customers"
+[0m22:21:25.717906 [debug] [Thread-1 (]: On model.retail.stg_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.stg_customers"} */
+
+  
+  create view "retail"."staging"."stg_customers__dbt_tmp" as (
+    -- Same cleaning as the pandas step in Practice 10:
+-- trim strings, standardise region to Title Case, cast types.
+select
+    cast(trim(customer_id) as integer)                         as customer_id,
+    trim(name)                                                 as customer_name,
+    upper(left(trim(region), 1)) || lower(substr(trim(region), 2)) as region
+from "retail"."raw"."customers"
+  );
+
+[0m22:21:25.719550 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:25.725179 [debug] [Thread-1 (]: Using duckdb connection "model.retail.stg_customers"
+[0m22:21:25.725702 [debug] [Thread-1 (]: On model.retail.stg_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.stg_customers"} */
+alter view "retail"."staging"."stg_customers" rename to "stg_customers__dbt_backup"
+[0m22:21:25.726542 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m22:21:25.728463 [debug] [Thread-1 (]: Using duckdb connection "model.retail.stg_customers"
+[0m22:21:25.728975 [debug] [Thread-1 (]: On model.retail.stg_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.stg_customers"} */
+alter view "retail"."staging"."stg_customers__dbt_tmp" rename to "stg_customers"
+[0m22:21:25.729794 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m22:21:25.750526 [debug] [Thread-1 (]: On model.retail.stg_customers: COMMIT
+[0m22:21:25.751680 [debug] [Thread-1 (]: Using duckdb connection "model.retail.stg_customers"
+[0m22:21:25.752602 [debug] [Thread-1 (]: On model.retail.stg_customers: COMMIT
+[0m22:21:25.778345 [debug] [Thread-1 (]: SQL status: OK in 0.025 seconds
+[0m22:21:25.785902 [debug] [Thread-1 (]: Using duckdb connection "model.retail.stg_customers"
+[0m22:21:25.788504 [debug] [Thread-1 (]: On model.retail.stg_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.stg_customers"} */
+
+      drop view if exists "retail"."staging"."stg_customers__dbt_backup" cascade
+    
+[0m22:21:25.791112 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m22:21:25.796915 [debug] [Thread-1 (]: On model.retail.stg_customers: Close
+[0m22:21:25.816824 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'ead53887-33ed-494d-87ff-17af6a9daee0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d80b9a56510>]}
+[0m22:21:25.817938 [info ] [Thread-1 (]: 1 of 12 OK created sql view model staging.stg_customers ........................ [[32mOK[0m in 0.15s]
+[0m22:21:25.818848 [debug] [Thread-1 (]: Finished running node model.retail.stg_customers
+[0m22:21:25.819494 [debug] [Thread-1 (]: Began running node model.retail.stg_products
+[0m22:21:25.820215 [info ] [Thread-1 (]: 2 of 12 START sql view model staging.stg_products .............................. [RUN]
+[0m22:21:25.821041 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.retail.stg_customers, now model.retail.stg_products)
+[0m22:21:25.821600 [debug] [Thread-1 (]: Began compiling node model.retail.stg_products
+[0m22:21:25.823748 [debug] [Thread-1 (]: Writing injected SQL for node "model.retail.stg_products"
+[0m22:21:25.824609 [debug] [Thread-1 (]: Began executing node model.retail.stg_products
+[0m22:21:25.828189 [debug] [Thread-1 (]: Writing runtime sql for node "model.retail.stg_products"
+[0m22:21:25.828956 [debug] [Thread-1 (]: Using duckdb connection "model.retail.stg_products"
+[0m22:21:25.829505 [debug] [Thread-1 (]: On model.retail.stg_products: BEGIN
+[0m22:21:25.829982 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:21:25.830851 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:25.831373 [debug] [Thread-1 (]: Using duckdb connection "model.retail.stg_products"
+[0m22:21:25.831859 [debug] [Thread-1 (]: On model.retail.stg_products: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.stg_products"} */
+
+  
+  create view "retail"."staging"."stg_products__dbt_tmp" as (
+    select
+    cast(trim(product_id) as integer) as product_id,
+    trim(product_name)                as product_name,
+    trim(category)                    as category
+from "retail"."raw"."products"
+  );
+
+[0m22:21:25.833128 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:25.835130 [debug] [Thread-1 (]: Using duckdb connection "model.retail.stg_products"
+[0m22:21:25.835641 [debug] [Thread-1 (]: On model.retail.stg_products: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.stg_products"} */
+alter view "retail"."staging"."stg_products" rename to "stg_products__dbt_backup"
+[0m22:21:25.836446 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m22:21:25.838391 [debug] [Thread-1 (]: Using duckdb connection "model.retail.stg_products"
+[0m22:21:25.838897 [debug] [Thread-1 (]: On model.retail.stg_products: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.stg_products"} */
+alter view "retail"."staging"."stg_products__dbt_tmp" rename to "stg_products"
+[0m22:21:25.839748 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m22:21:25.841209 [debug] [Thread-1 (]: On model.retail.stg_products: COMMIT
+[0m22:21:25.841712 [debug] [Thread-1 (]: Using duckdb connection "model.retail.stg_products"
+[0m22:21:25.842223 [debug] [Thread-1 (]: On model.retail.stg_products: COMMIT
+[0m22:21:25.844922 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m22:21:25.847520 [debug] [Thread-1 (]: Using duckdb connection "model.retail.stg_products"
+[0m22:21:25.848233 [debug] [Thread-1 (]: On model.retail.stg_products: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.stg_products"} */
+
+      drop view if exists "retail"."staging"."stg_products__dbt_backup" cascade
+    
+[0m22:21:25.850127 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:25.851429 [debug] [Thread-1 (]: On model.retail.stg_products: Close
+[0m22:21:25.852111 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'ead53887-33ed-494d-87ff-17af6a9daee0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d80b8ed31d0>]}
+[0m22:21:25.852796 [info ] [Thread-1 (]: 2 of 12 OK created sql view model staging.stg_products ......................... [[32mOK[0m in 0.03s]
+[0m22:21:25.853595 [debug] [Thread-1 (]: Finished running node model.retail.stg_products
+[0m22:21:25.854159 [debug] [Thread-1 (]: Began running node model.retail.stg_sales
+[0m22:21:25.854723 [info ] [Thread-1 (]: 3 of 12 START sql view model staging.stg_sales ................................. [RUN]
+[0m22:21:25.855468 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.retail.stg_products, now model.retail.stg_sales)
+[0m22:21:25.856082 [debug] [Thread-1 (]: Began compiling node model.retail.stg_sales
+[0m22:21:25.858071 [debug] [Thread-1 (]: Writing injected SQL for node "model.retail.stg_sales"
+[0m22:21:25.858870 [debug] [Thread-1 (]: Began executing node model.retail.stg_sales
+[0m22:21:25.862408 [debug] [Thread-1 (]: Writing runtime sql for node "model.retail.stg_sales"
+[0m22:21:25.863393 [debug] [Thread-1 (]: Using duckdb connection "model.retail.stg_sales"
+[0m22:21:25.864285 [debug] [Thread-1 (]: On model.retail.stg_sales: BEGIN
+[0m22:21:25.864769 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:21:25.865804 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:25.866555 [debug] [Thread-1 (]: Using duckdb connection "model.retail.stg_sales"
+[0m22:21:25.867360 [debug] [Thread-1 (]: On model.retail.stg_sales: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.stg_sales"} */
+
+  
+  create view "retail"."staging"."stg_sales__dbt_tmp" as (
+    -- pandas equivalent (Practice 10):
+--   pd.to_datetime(errors="coerce"), pd.to_numeric(...).fillna(0),
+--   drop negative quantity, drop_duplicates(order_id), total = qty * price
+with typed as (
+    select
+        try_cast(trim(order_id)    as integer)        as order_id,
+        try_cast(trim(customer_id) as integer)        as customer_id,
+        try_cast(trim(product_id)  as integer)        as product_id,
+        try_cast(trim(order_date)  as date)           as order_date,
+        coalesce(try_cast(trim(quantity) as integer), 0) as quantity,
+        try_cast(trim(price)       as decimal(14, 2)) as price,
+        _source_file,
+        _loaded_at
+    from "retail"."raw"."sales"
+),
+
+deduplicated as (
+    select *
+    from typed
+    qualify row_number() over (partition by order_id order by _source_file desc) = 1
+)
+
+select
+    order_id,
+    customer_id,
+    product_id,
+    order_date,
+    quantity,
+    price,
+    quantity * price as total_amount,
+    _source_file
+from deduplicated
+where quantity >= 0
+  );
+
+[0m22:21:25.869515 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m22:21:25.871529 [debug] [Thread-1 (]: Using duckdb connection "model.retail.stg_sales"
+[0m22:21:25.872057 [debug] [Thread-1 (]: On model.retail.stg_sales: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.stg_sales"} */
+alter view "retail"."staging"."stg_sales" rename to "stg_sales__dbt_backup"
+[0m22:21:25.872906 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m22:21:25.874862 [debug] [Thread-1 (]: Using duckdb connection "model.retail.stg_sales"
+[0m22:21:25.875394 [debug] [Thread-1 (]: On model.retail.stg_sales: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.stg_sales"} */
+alter view "retail"."staging"."stg_sales__dbt_tmp" rename to "stg_sales"
+[0m22:21:25.876238 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m22:21:25.877599 [debug] [Thread-1 (]: On model.retail.stg_sales: COMMIT
+[0m22:21:25.878130 [debug] [Thread-1 (]: Using duckdb connection "model.retail.stg_sales"
+[0m22:21:25.878615 [debug] [Thread-1 (]: On model.retail.stg_sales: COMMIT
+[0m22:21:25.881475 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m22:21:25.882977 [debug] [Thread-1 (]: Using duckdb connection "model.retail.stg_sales"
+[0m22:21:25.883523 [debug] [Thread-1 (]: On model.retail.stg_sales: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.stg_sales"} */
+
+      drop view if exists "retail"."staging"."stg_sales__dbt_backup" cascade
+    
+[0m22:21:25.885741 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m22:21:25.887076 [debug] [Thread-1 (]: On model.retail.stg_sales: Close
+[0m22:21:25.887706 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'ead53887-33ed-494d-87ff-17af6a9daee0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d80b8ed4e10>]}
+[0m22:21:25.888421 [info ] [Thread-1 (]: 3 of 12 OK created sql view model staging.stg_sales ............................ [[32mOK[0m in 0.03s]
+[0m22:21:25.889206 [debug] [Thread-1 (]: Finished running node model.retail.stg_sales
+[0m22:21:25.889724 [debug] [Thread-1 (]: Began running node model.retail.dim_customer
+[0m22:21:25.890383 [info ] [Thread-1 (]: 4 of 12 START sql table model dw.dim_customer .................................. [RUN]
+[0m22:21:25.890950 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.retail.stg_sales, now model.retail.dim_customer)
+[0m22:21:25.893192 [debug] [Thread-1 (]: Began compiling node model.retail.dim_customer
+[0m22:21:25.897741 [debug] [Thread-1 (]: Writing injected SQL for node "model.retail.dim_customer"
+[0m22:21:25.899761 [debug] [Thread-1 (]: Began executing node model.retail.dim_customer
+[0m22:21:25.901918 [debug] [Thread-1 (]: Using duckdb connection "model.retail.dim_customer"
+[0m22:21:25.903412 [debug] [Thread-1 (]: On model.retail.dim_customer: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.dim_customer"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('retail')
+                      and lower(schema_name) = lower('dw')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m22:21:25.904063 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:21:25.906262 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m22:21:25.981538 [debug] [Thread-1 (]: Writing runtime sql for node "model.retail.dim_customer"
+[0m22:21:25.982940 [debug] [Thread-1 (]: Using duckdb connection "model.retail.dim_customer"
+[0m22:21:25.983779 [debug] [Thread-1 (]: On model.retail.dim_customer: BEGIN
+[0m22:21:25.984952 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m22:21:25.985775 [debug] [Thread-1 (]: Using duckdb connection "model.retail.dim_customer"
+[0m22:21:25.986586 [debug] [Thread-1 (]: On model.retail.dim_customer: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.dim_customer"} */
+
+    
+
+    create  table
+      "retail"."dw"."dim_customer__dbt_tmp"
+  
+    
+    as (
+      select distinct
+    customer_id,
+    customer_name,
+    region
+from "retail"."staging"."stg_customers"
+    );
+    
+  
+[0m22:21:26.023310 [debug] [Thread-1 (]: SQL status: OK in 0.036 seconds
+[0m22:21:26.029708 [debug] [Thread-1 (]: Using duckdb connection "model.retail.dim_customer"
+[0m22:21:26.030236 [debug] [Thread-1 (]: On model.retail.dim_customer: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.dim_customer"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE database_name = 'retail'
+      AND schema_name = 'dw'
+      AND table_name = 'dim_customer'
+  
+[0m22:21:26.031647 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:26.037597 [debug] [Thread-1 (]: Using duckdb connection "model.retail.dim_customer"
+[0m22:21:26.038406 [debug] [Thread-1 (]: On model.retail.dim_customer: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.dim_customer"} */
+alter table "retail"."dw"."dim_customer" rename to "dim_customer__dbt_backup"
+[0m22:21:26.039483 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m22:21:26.041420 [debug] [Thread-1 (]: Using duckdb connection "model.retail.dim_customer"
+[0m22:21:26.041930 [debug] [Thread-1 (]: On model.retail.dim_customer: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.dim_customer"} */
+alter table "retail"."dw"."dim_customer__dbt_tmp" rename to "dim_customer"
+[0m22:21:26.042782 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m22:21:26.050242 [debug] [Thread-1 (]: On model.retail.dim_customer: COMMIT
+[0m22:21:26.050780 [debug] [Thread-1 (]: Using duckdb connection "model.retail.dim_customer"
+[0m22:21:26.051310 [debug] [Thread-1 (]: On model.retail.dim_customer: COMMIT
+[0m22:21:26.054582 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m22:21:26.056165 [debug] [Thread-1 (]: Using duckdb connection "model.retail.dim_customer"
+[0m22:21:26.056667 [debug] [Thread-1 (]: On model.retail.dim_customer: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.dim_customer"} */
+
+      drop table if exists "retail"."dw"."dim_customer__dbt_backup" cascade
+    
+[0m22:21:26.058923 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m22:21:26.060297 [debug] [Thread-1 (]: On model.retail.dim_customer: Close
+[0m22:21:26.061021 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'ead53887-33ed-494d-87ff-17af6a9daee0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d80b858ad50>]}
+[0m22:21:26.061758 [info ] [Thread-1 (]: 4 of 12 OK created sql table model dw.dim_customer ............................. [[32mOK[0m in 0.17s]
+[0m22:21:26.062590 [debug] [Thread-1 (]: Finished running node model.retail.dim_customer
+[0m22:21:26.063161 [debug] [Thread-1 (]: Began running node model.retail.dim_product
+[0m22:21:26.063765 [info ] [Thread-1 (]: 5 of 12 START sql table model dw.dim_product ................................... [RUN]
+[0m22:21:26.064410 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.retail.dim_customer, now model.retail.dim_product)
+[0m22:21:26.064905 [debug] [Thread-1 (]: Began compiling node model.retail.dim_product
+[0m22:21:26.066698 [debug] [Thread-1 (]: Writing injected SQL for node "model.retail.dim_product"
+[0m22:21:26.067566 [debug] [Thread-1 (]: Began executing node model.retail.dim_product
+[0m22:21:26.071678 [debug] [Thread-1 (]: Writing runtime sql for node "model.retail.dim_product"
+[0m22:21:26.072762 [debug] [Thread-1 (]: Using duckdb connection "model.retail.dim_product"
+[0m22:21:26.073514 [debug] [Thread-1 (]: On model.retail.dim_product: BEGIN
+[0m22:21:26.074269 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:21:26.075340 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:26.076125 [debug] [Thread-1 (]: Using duckdb connection "model.retail.dim_product"
+[0m22:21:26.076762 [debug] [Thread-1 (]: On model.retail.dim_product: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.dim_product"} */
+
+    
+
+    create  table
+      "retail"."dw"."dim_product__dbt_tmp"
+  
+    
+    as (
+      select distinct
+    product_id,
+    product_name,
+    category
+from "retail"."staging"."stg_products"
+    );
+    
+  
+[0m22:21:26.079229 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m22:21:26.080803 [debug] [Thread-1 (]: Using duckdb connection "model.retail.dim_product"
+[0m22:21:26.081452 [debug] [Thread-1 (]: On model.retail.dim_product: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.dim_product"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE database_name = 'retail'
+      AND schema_name = 'dw'
+      AND table_name = 'dim_product'
+  
+[0m22:21:26.082604 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:26.084867 [debug] [Thread-1 (]: Using duckdb connection "model.retail.dim_product"
+[0m22:21:26.085477 [debug] [Thread-1 (]: On model.retail.dim_product: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.dim_product"} */
+alter table "retail"."dw"."dim_product" rename to "dim_product__dbt_backup"
+[0m22:21:26.086350 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m22:21:26.088300 [debug] [Thread-1 (]: Using duckdb connection "model.retail.dim_product"
+[0m22:21:26.088812 [debug] [Thread-1 (]: On model.retail.dim_product: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.dim_product"} */
+alter table "retail"."dw"."dim_product__dbt_tmp" rename to "dim_product"
+[0m22:21:26.089659 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m22:21:26.091230 [debug] [Thread-1 (]: On model.retail.dim_product: COMMIT
+[0m22:21:26.093166 [debug] [Thread-1 (]: Using duckdb connection "model.retail.dim_product"
+[0m22:21:26.093748 [debug] [Thread-1 (]: On model.retail.dim_product: COMMIT
+[0m22:21:26.099378 [debug] [Thread-1 (]: SQL status: OK in 0.005 seconds
+[0m22:21:26.101387 [debug] [Thread-1 (]: Using duckdb connection "model.retail.dim_product"
+[0m22:21:26.102042 [debug] [Thread-1 (]: On model.retail.dim_product: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.dim_product"} */
+
+      drop table if exists "retail"."dw"."dim_product__dbt_backup" cascade
+    
+[0m22:21:26.107421 [debug] [Thread-1 (]: SQL status: OK in 0.005 seconds
+[0m22:21:26.109069 [debug] [Thread-1 (]: On model.retail.dim_product: Close
+[0m22:21:26.109882 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'ead53887-33ed-494d-87ff-17af6a9daee0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d80b90a1b70>]}
+[0m22:21:26.110813 [info ] [Thread-1 (]: 5 of 12 OK created sql table model dw.dim_product .............................. [[32mOK[0m in 0.05s]
+[0m22:21:26.111819 [debug] [Thread-1 (]: Finished running node model.retail.dim_product
+[0m22:21:26.112513 [debug] [Thread-1 (]: Began running node model.retail.dim_date
+[0m22:21:26.113367 [info ] [Thread-1 (]: 6 of 12 START sql table model dw.dim_date ...................................... [RUN]
+[0m22:21:26.114192 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.retail.dim_product, now model.retail.dim_date)
+[0m22:21:26.114761 [debug] [Thread-1 (]: Began compiling node model.retail.dim_date
+[0m22:21:26.116860 [debug] [Thread-1 (]: Writing injected SQL for node "model.retail.dim_date"
+[0m22:21:26.117850 [debug] [Thread-1 (]: Began executing node model.retail.dim_date
+[0m22:21:26.121798 [debug] [Thread-1 (]: Writing runtime sql for node "model.retail.dim_date"
+[0m22:21:26.122610 [debug] [Thread-1 (]: Using duckdb connection "model.retail.dim_date"
+[0m22:21:26.123493 [debug] [Thread-1 (]: On model.retail.dim_date: BEGIN
+[0m22:21:26.124280 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:21:26.125282 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:26.125873 [debug] [Thread-1 (]: Using duckdb connection "model.retail.dim_date"
+[0m22:21:26.126737 [debug] [Thread-1 (]: On model.retail.dim_date: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.dim_date"} */
+
+    
+
+    create  table
+      "retail"."dw"."dim_date__dbt_tmp"
+  
+    
+    as (
+      with d as (
+    select distinct order_date as dt
+    from "retail"."staging"."stg_sales"
+    where order_date is not null
+)
+select
+    dt                         as date_key,
+    extract(year  from dt)::int as year,
+    extract(month from dt)::int as month,
+    strftime(dt, '%Y-%m')      as ym
+from d
+    );
+    
+  
+[0m22:21:26.134019 [debug] [Thread-1 (]: SQL status: OK in 0.006 seconds
+[0m22:21:26.135247 [debug] [Thread-1 (]: Using duckdb connection "model.retail.dim_date"
+[0m22:21:26.135744 [debug] [Thread-1 (]: On model.retail.dim_date: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.dim_date"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE database_name = 'retail'
+      AND schema_name = 'dw'
+      AND table_name = 'dim_date'
+  
+[0m22:21:26.136979 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:26.139464 [debug] [Thread-1 (]: Using duckdb connection "model.retail.dim_date"
+[0m22:21:26.140227 [debug] [Thread-1 (]: On model.retail.dim_date: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.dim_date"} */
+alter table "retail"."dw"."dim_date" rename to "dim_date__dbt_backup"
+[0m22:21:26.141378 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m22:21:26.143824 [debug] [Thread-1 (]: Using duckdb connection "model.retail.dim_date"
+[0m22:21:26.144372 [debug] [Thread-1 (]: On model.retail.dim_date: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.dim_date"} */
+alter table "retail"."dw"."dim_date__dbt_tmp" rename to "dim_date"
+[0m22:21:26.145199 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m22:21:26.146714 [debug] [Thread-1 (]: On model.retail.dim_date: COMMIT
+[0m22:21:26.147240 [debug] [Thread-1 (]: Using duckdb connection "model.retail.dim_date"
+[0m22:21:26.147737 [debug] [Thread-1 (]: On model.retail.dim_date: COMMIT
+[0m22:21:26.151169 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m22:21:26.152706 [debug] [Thread-1 (]: Using duckdb connection "model.retail.dim_date"
+[0m22:21:26.153249 [debug] [Thread-1 (]: On model.retail.dim_date: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.dim_date"} */
+
+      drop table if exists "retail"."dw"."dim_date__dbt_backup" cascade
+    
+[0m22:21:26.155188 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:26.157699 [debug] [Thread-1 (]: On model.retail.dim_date: Close
+[0m22:21:26.159507 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'ead53887-33ed-494d-87ff-17af6a9daee0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d80b8f43290>]}
+[0m22:21:26.160358 [info ] [Thread-1 (]: 6 of 12 OK created sql table model dw.dim_date ................................. [[32mOK[0m in 0.05s]
+[0m22:21:26.161468 [debug] [Thread-1 (]: Finished running node model.retail.dim_date
+[0m22:21:26.162333 [debug] [Thread-1 (]: Began running node model.retail.fact_sales
+[0m22:21:26.163290 [info ] [Thread-1 (]: 7 of 12 START sql table model dw.fact_sales .................................... [RUN]
+[0m22:21:26.164211 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.retail.dim_date, now model.retail.fact_sales)
+[0m22:21:26.164949 [debug] [Thread-1 (]: Began compiling node model.retail.fact_sales
+[0m22:21:26.168173 [debug] [Thread-1 (]: Writing injected SQL for node "model.retail.fact_sales"
+[0m22:21:26.169371 [debug] [Thread-1 (]: Began executing node model.retail.fact_sales
+[0m22:21:26.173813 [debug] [Thread-1 (]: Writing runtime sql for node "model.retail.fact_sales"
+[0m22:21:26.174949 [debug] [Thread-1 (]: Using duckdb connection "model.retail.fact_sales"
+[0m22:21:26.175760 [debug] [Thread-1 (]: On model.retail.fact_sales: BEGIN
+[0m22:21:26.176497 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:21:26.177534 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:26.178320 [debug] [Thread-1 (]: Using duckdb connection "model.retail.fact_sales"
+[0m22:21:26.179064 [debug] [Thread-1 (]: On model.retail.fact_sales: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.fact_sales"} */
+
+    
+
+    create  table
+      "retail"."dw"."fact_sales__dbt_tmp"
+  
+    
+    as (
+      -- The fact table: one row per order line, with keys to every dimension.
+select
+    order_id,
+    order_date   as date_key,
+    customer_id,
+    product_id,
+    quantity,
+    price,
+    total_amount
+from "retail"."staging"."stg_sales"
+where order_date is not null
+    );
+    
+  
+[0m22:21:26.185028 [debug] [Thread-1 (]: SQL status: OK in 0.005 seconds
+[0m22:21:26.186215 [debug] [Thread-1 (]: Using duckdb connection "model.retail.fact_sales"
+[0m22:21:26.186739 [debug] [Thread-1 (]: On model.retail.fact_sales: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.fact_sales"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE database_name = 'retail'
+      AND schema_name = 'dw'
+      AND table_name = 'fact_sales'
+  
+[0m22:21:26.187928 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:26.191187 [debug] [Thread-1 (]: Using duckdb connection "model.retail.fact_sales"
+[0m22:21:26.191932 [debug] [Thread-1 (]: On model.retail.fact_sales: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.fact_sales"} */
+alter table "retail"."dw"."fact_sales" rename to "fact_sales__dbt_backup"
+[0m22:21:26.192927 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m22:21:26.195361 [debug] [Thread-1 (]: Using duckdb connection "model.retail.fact_sales"
+[0m22:21:26.196058 [debug] [Thread-1 (]: On model.retail.fact_sales: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.fact_sales"} */
+alter table "retail"."dw"."fact_sales__dbt_tmp" rename to "fact_sales"
+[0m22:21:26.197058 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m22:21:26.199132 [debug] [Thread-1 (]: On model.retail.fact_sales: COMMIT
+[0m22:21:26.199787 [debug] [Thread-1 (]: Using duckdb connection "model.retail.fact_sales"
+[0m22:21:26.200406 [debug] [Thread-1 (]: On model.retail.fact_sales: COMMIT
+[0m22:21:26.206841 [debug] [Thread-1 (]: SQL status: OK in 0.006 seconds
+[0m22:21:26.208839 [debug] [Thread-1 (]: Using duckdb connection "model.retail.fact_sales"
+[0m22:21:26.209861 [debug] [Thread-1 (]: On model.retail.fact_sales: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.fact_sales"} */
+
+      drop table if exists "retail"."dw"."fact_sales__dbt_backup" cascade
+    
+[0m22:21:26.214315 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m22:21:26.215963 [debug] [Thread-1 (]: On model.retail.fact_sales: Close
+[0m22:21:26.216728 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'ead53887-33ed-494d-87ff-17af6a9daee0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d80b8f43590>]}
+[0m22:21:26.217474 [info ] [Thread-1 (]: 7 of 12 OK created sql table model dw.fact_sales ............................... [[32mOK[0m in 0.05s]
+[0m22:21:26.218268 [debug] [Thread-1 (]: Finished running node model.retail.fact_sales
+[0m22:21:26.219357 [debug] [Thread-1 (]: Began running node model.retail.mart_monthly_revenue
+[0m22:21:26.219946 [info ] [Thread-1 (]: 8 of 12 START sql table model dw.mart_monthly_revenue .......................... [RUN]
+[0m22:21:26.220599 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.retail.fact_sales, now model.retail.mart_monthly_revenue)
+[0m22:21:26.221119 [debug] [Thread-1 (]: Began compiling node model.retail.mart_monthly_revenue
+[0m22:21:26.223719 [debug] [Thread-1 (]: Writing injected SQL for node "model.retail.mart_monthly_revenue"
+[0m22:21:26.224733 [debug] [Thread-1 (]: Began executing node model.retail.mart_monthly_revenue
+[0m22:21:26.228032 [debug] [Thread-1 (]: Writing runtime sql for node "model.retail.mart_monthly_revenue"
+[0m22:21:26.228831 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_monthly_revenue"
+[0m22:21:26.229370 [debug] [Thread-1 (]: On model.retail.mart_monthly_revenue: BEGIN
+[0m22:21:26.229843 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:21:26.230581 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:26.231089 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_monthly_revenue"
+[0m22:21:26.231584 [debug] [Thread-1 (]: On model.retail.mart_monthly_revenue: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.mart_monthly_revenue"} */
+
+    
+
+    create  table
+      "retail"."dw"."mart_monthly_revenue__dbt_tmp"
+  
+    
+    as (
+      -- A BI-ready table: the "Analytic Query" from Practice 10, now rebuilt automatically.
+select
+    d.ym,
+    p.category,
+    p.product_name,
+    sum(f.quantity)     as units_sold,
+    sum(f.total_amount) as revenue
+from "retail"."dw"."fact_sales"  f
+join "retail"."dw"."dim_product" p on f.product_id = p.product_id
+join "retail"."dw"."dim_date"    d on f.date_key   = d.date_key
+group by all
+order by d.ym, revenue desc
+    );
+    
+  
+[0m22:21:26.237952 [debug] [Thread-1 (]: SQL status: OK in 0.006 seconds
+[0m22:21:26.239663 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_monthly_revenue"
+[0m22:21:26.240524 [debug] [Thread-1 (]: On model.retail.mart_monthly_revenue: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.mart_monthly_revenue"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE database_name = 'retail'
+      AND schema_name = 'dw'
+      AND table_name = 'mart_monthly_revenue'
+  
+[0m22:21:26.242108 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:26.244788 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_monthly_revenue"
+[0m22:21:26.245371 [debug] [Thread-1 (]: On model.retail.mart_monthly_revenue: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.mart_monthly_revenue"} */
+alter table "retail"."dw"."mart_monthly_revenue" rename to "mart_monthly_revenue__dbt_backup"
+[0m22:21:26.246205 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m22:21:26.248544 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_monthly_revenue"
+[0m22:21:26.249089 [debug] [Thread-1 (]: On model.retail.mart_monthly_revenue: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.mart_monthly_revenue"} */
+alter table "retail"."dw"."mart_monthly_revenue__dbt_tmp" rename to "mart_monthly_revenue"
+[0m22:21:26.249891 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m22:21:26.251472 [debug] [Thread-1 (]: On model.retail.mart_monthly_revenue: COMMIT
+[0m22:21:26.252005 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_monthly_revenue"
+[0m22:21:26.252518 [debug] [Thread-1 (]: On model.retail.mart_monthly_revenue: COMMIT
+[0m22:21:26.257732 [debug] [Thread-1 (]: SQL status: OK in 0.005 seconds
+[0m22:21:26.259306 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_monthly_revenue"
+[0m22:21:26.259818 [debug] [Thread-1 (]: On model.retail.mart_monthly_revenue: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.mart_monthly_revenue"} */
+
+      drop table if exists "retail"."dw"."mart_monthly_revenue__dbt_backup" cascade
+    
+[0m22:21:26.263197 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m22:21:26.265301 [debug] [Thread-1 (]: On model.retail.mart_monthly_revenue: Close
+[0m22:21:26.266328 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'ead53887-33ed-494d-87ff-17af6a9daee0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d80b8f436b0>]}
+[0m22:21:26.267106 [info ] [Thread-1 (]: 8 of 12 OK created sql table model dw.mart_monthly_revenue ..................... [[32mOK[0m in 0.05s]
+[0m22:21:26.267917 [debug] [Thread-1 (]: Finished running node model.retail.mart_monthly_revenue
+[0m22:21:26.268549 [debug] [Thread-1 (]: Began running node model.retail.mart_revenue_growth
+[0m22:21:26.269216 [info ] [Thread-1 (]: 9 of 12 START sql table model dw.mart_revenue_growth ........................... [RUN]
+[0m22:21:26.269871 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.retail.mart_monthly_revenue, now model.retail.mart_revenue_growth)
+[0m22:21:26.270432 [debug] [Thread-1 (]: Began compiling node model.retail.mart_revenue_growth
+[0m22:21:26.272725 [debug] [Thread-1 (]: Writing injected SQL for node "model.retail.mart_revenue_growth"
+[0m22:21:26.276155 [debug] [Thread-1 (]: Began executing node model.retail.mart_revenue_growth
+[0m22:21:26.280801 [debug] [Thread-1 (]: Writing runtime sql for node "model.retail.mart_revenue_growth"
+[0m22:21:26.282063 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_revenue_growth"
+[0m22:21:26.282948 [debug] [Thread-1 (]: On model.retail.mart_revenue_growth: BEGIN
+[0m22:21:26.283741 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:21:26.284943 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:26.285686 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_revenue_growth"
+[0m22:21:26.286369 [debug] [Thread-1 (]: On model.retail.mart_revenue_growth: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.mart_revenue_growth"} */
+
+    
+
+    create  table
+      "retail"."dw"."mart_revenue_growth__dbt_tmp"
+  
+    
+    as (
+      with monthly as (
+    select
+        d.ym,
+        sum(f.total_amount) as revenue
+    from "retail"."dw"."fact_sales" f
+    join "retail"."dw"."dim_date" d on f.date_key = d.date_key
+    group by 1
+)
+
+select
+    ym,
+    revenue,
+    lag(revenue) over (order by ym)                               as prev_month_revenue,
+    revenue - lag(revenue) over (order by ym)                     as revenue_diff,
+    round(
+        (revenue - lag(revenue) over (order by ym)) * 100.0
+        / nullif(lag(revenue) over (order by ym), 0),
+        2
+    )                                                             as mom_growth_pct
+from monthly
+order by ym
+    );
+    
+  
+[0m22:21:26.292304 [debug] [Thread-1 (]: SQL status: OK in 0.005 seconds
+[0m22:21:26.293895 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_revenue_growth"
+[0m22:21:26.294535 [debug] [Thread-1 (]: On model.retail.mart_revenue_growth: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.mart_revenue_growth"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE database_name = 'retail'
+      AND schema_name = 'dw'
+      AND table_name = 'mart_revenue_growth'
+  
+[0m22:21:26.295860 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:26.298890 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_revenue_growth"
+[0m22:21:26.299556 [debug] [Thread-1 (]: On model.retail.mart_revenue_growth: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.mart_revenue_growth"} */
+alter table "retail"."dw"."mart_revenue_growth" rename to "mart_revenue_growth__dbt_backup"
+[0m22:21:26.300517 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m22:21:26.302896 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_revenue_growth"
+[0m22:21:26.303581 [debug] [Thread-1 (]: On model.retail.mart_revenue_growth: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.mart_revenue_growth"} */
+alter table "retail"."dw"."mart_revenue_growth__dbt_tmp" rename to "mart_revenue_growth"
+[0m22:21:26.304519 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m22:21:26.306439 [debug] [Thread-1 (]: On model.retail.mart_revenue_growth: COMMIT
+[0m22:21:26.307060 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_revenue_growth"
+[0m22:21:26.307635 [debug] [Thread-1 (]: On model.retail.mart_revenue_growth: COMMIT
+[0m22:21:26.312906 [debug] [Thread-1 (]: SQL status: OK in 0.005 seconds
+[0m22:21:26.315378 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_revenue_growth"
+[0m22:21:26.315884 [debug] [Thread-1 (]: On model.retail.mart_revenue_growth: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.mart_revenue_growth"} */
+
+      drop table if exists "retail"."dw"."mart_revenue_growth__dbt_backup" cascade
+    
+[0m22:21:26.318155 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m22:21:26.319594 [debug] [Thread-1 (]: On model.retail.mart_revenue_growth: Close
+[0m22:21:26.320289 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'ead53887-33ed-494d-87ff-17af6a9daee0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d80b8f437d0>]}
+[0m22:21:26.321030 [info ] [Thread-1 (]: 9 of 12 OK created sql table model dw.mart_revenue_growth ...................... [[32mOK[0m in 0.05s]
+[0m22:21:26.321786 [debug] [Thread-1 (]: Finished running node model.retail.mart_revenue_growth
+[0m22:21:26.322450 [debug] [Thread-1 (]: Began running node model.retail.mart_sales_region_month
+[0m22:21:26.323071 [info ] [Thread-1 (]: 10 of 12 START sql table model dw.mart_sales_region_month ...................... [RUN]
+[0m22:21:26.323737 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.retail.mart_revenue_growth, now model.retail.mart_sales_region_month)
+[0m22:21:26.324234 [debug] [Thread-1 (]: Began compiling node model.retail.mart_sales_region_month
+[0m22:21:26.326685 [debug] [Thread-1 (]: Writing injected SQL for node "model.retail.mart_sales_region_month"
+[0m22:21:26.327495 [debug] [Thread-1 (]: Began executing node model.retail.mart_sales_region_month
+[0m22:21:26.331333 [debug] [Thread-1 (]: Writing runtime sql for node "model.retail.mart_sales_region_month"
+[0m22:21:26.332166 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_sales_region_month"
+[0m22:21:26.332685 [debug] [Thread-1 (]: On model.retail.mart_sales_region_month: BEGIN
+[0m22:21:26.333177 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:21:26.333843 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:26.334379 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_sales_region_month"
+[0m22:21:26.334874 [debug] [Thread-1 (]: On model.retail.mart_sales_region_month: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.mart_sales_region_month"} */
+
+    
+
+    create  table
+      "retail"."dw"."mart_sales_region_month__dbt_tmp"
+  
+    
+    as (
+      select
+    d.ym,
+    c.region,
+    count(distinct f.order_id) as total_orders,
+    sum(f.total_amount)        as revenue
+from "retail"."dw"."fact_sales" f
+join "retail"."dw"."dim_customer" c on f.customer_id = c.customer_id
+join "retail"."dw"."dim_date"     d on f.date_key = d.date_key
+group by 1, 2
+order by 1, 4 desc
+    );
+    
+  
+[0m22:21:26.341419 [debug] [Thread-1 (]: SQL status: OK in 0.006 seconds
+[0m22:21:26.342590 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_sales_region_month"
+[0m22:21:26.343137 [debug] [Thread-1 (]: On model.retail.mart_sales_region_month: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.mart_sales_region_month"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE database_name = 'retail'
+      AND schema_name = 'dw'
+      AND table_name = 'mart_sales_region_month'
+  
+[0m22:21:26.344280 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:26.346556 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_sales_region_month"
+[0m22:21:26.347094 [debug] [Thread-1 (]: On model.retail.mart_sales_region_month: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.mart_sales_region_month"} */
+alter table "retail"."dw"."mart_sales_region_month" rename to "mart_sales_region_month__dbt_backup"
+[0m22:21:26.347917 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m22:21:26.349865 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_sales_region_month"
+[0m22:21:26.350403 [debug] [Thread-1 (]: On model.retail.mart_sales_region_month: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.mart_sales_region_month"} */
+alter table "retail"."dw"."mart_sales_region_month__dbt_tmp" rename to "mart_sales_region_month"
+[0m22:21:26.351197 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m22:21:26.352707 [debug] [Thread-1 (]: On model.retail.mart_sales_region_month: COMMIT
+[0m22:21:26.353223 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_sales_region_month"
+[0m22:21:26.353704 [debug] [Thread-1 (]: On model.retail.mart_sales_region_month: COMMIT
+[0m22:21:26.356830 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m22:21:26.358572 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_sales_region_month"
+[0m22:21:26.359391 [debug] [Thread-1 (]: On model.retail.mart_sales_region_month: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.mart_sales_region_month"} */
+
+      drop table if exists "retail"."dw"."mart_sales_region_month__dbt_backup" cascade
+    
+[0m22:21:26.363215 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m22:21:26.364514 [debug] [Thread-1 (]: On model.retail.mart_sales_region_month: Close
+[0m22:21:26.365199 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'ead53887-33ed-494d-87ff-17af6a9daee0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d80b8f438f0>]}
+[0m22:21:26.365910 [info ] [Thread-1 (]: 10 of 12 OK created sql table model dw.mart_sales_region_month ................. [[32mOK[0m in 0.04s]
+[0m22:21:26.366739 [debug] [Thread-1 (]: Finished running node model.retail.mart_sales_region_month
+[0m22:21:26.367389 [debug] [Thread-1 (]: Began running node model.retail.mart_top5_products_per_category
+[0m22:21:26.368370 [info ] [Thread-1 (]: 11 of 12 START sql table model dw.mart_top5_products_per_category .............. [RUN]
+[0m22:21:26.369303 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.retail.mart_sales_region_month, now model.retail.mart_top5_products_per_category)
+[0m22:21:26.370089 [debug] [Thread-1 (]: Began compiling node model.retail.mart_top5_products_per_category
+[0m22:21:26.373261 [debug] [Thread-1 (]: Writing injected SQL for node "model.retail.mart_top5_products_per_category"
+[0m22:21:26.374248 [debug] [Thread-1 (]: Began executing node model.retail.mart_top5_products_per_category
+[0m22:21:26.377564 [debug] [Thread-1 (]: Writing runtime sql for node "model.retail.mart_top5_products_per_category"
+[0m22:21:26.378454 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_top5_products_per_category"
+[0m22:21:26.378978 [debug] [Thread-1 (]: On model.retail.mart_top5_products_per_category: BEGIN
+[0m22:21:26.379517 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:21:26.380257 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:26.380770 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_top5_products_per_category"
+[0m22:21:26.381328 [debug] [Thread-1 (]: On model.retail.mart_top5_products_per_category: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.mart_top5_products_per_category"} */
+
+    
+
+    create  table
+      "retail"."dw"."mart_top5_products_per_category__dbt_tmp"
+  
+    
+    as (
+      with product_sales as (
+    select
+        p.category,
+        p.product_id,
+        p.product_name,
+        sum(f.quantity)     as total_quantity,
+        sum(f.total_amount) as total_revenue
+    from "retail"."dw"."fact_sales" f
+    join "retail"."dw"."dim_product" p on f.product_id = p.product_id
+    group by 1, 2, 3
+)
+
+select
+    category,
+    product_id,
+    product_name,
+    total_quantity,
+    total_revenue,
+    row_number() over (
+        partition by category
+        order by total_revenue desc
+    ) as rank_in_category
+from product_sales
+qualify rank_in_category <= 5
+order by category, rank_in_category
+    );
+    
+  
+[0m22:21:26.385579 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m22:21:26.386724 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_top5_products_per_category"
+[0m22:21:26.387270 [debug] [Thread-1 (]: On model.retail.mart_top5_products_per_category: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.mart_top5_products_per_category"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE database_name = 'retail'
+      AND schema_name = 'dw'
+      AND table_name = 'mart_top5_products_per_category'
+  
+[0m22:21:26.388408 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:26.390653 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_top5_products_per_category"
+[0m22:21:26.391187 [debug] [Thread-1 (]: On model.retail.mart_top5_products_per_category: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.mart_top5_products_per_category"} */
+alter table "retail"."dw"."mart_top5_products_per_category" rename to "mart_top5_products_per_category__dbt_backup"
+[0m22:21:26.392088 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m22:21:26.394468 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_top5_products_per_category"
+[0m22:21:26.395099 [debug] [Thread-1 (]: On model.retail.mart_top5_products_per_category: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.mart_top5_products_per_category"} */
+alter table "retail"."dw"."mart_top5_products_per_category__dbt_tmp" rename to "mart_top5_products_per_category"
+[0m22:21:26.396163 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m22:21:26.398154 [debug] [Thread-1 (]: On model.retail.mart_top5_products_per_category: COMMIT
+[0m22:21:26.398787 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_top5_products_per_category"
+[0m22:21:26.399569 [debug] [Thread-1 (]: On model.retail.mart_top5_products_per_category: COMMIT
+[0m22:21:26.402673 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m22:21:26.404536 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_top5_products_per_category"
+[0m22:21:26.405201 [debug] [Thread-1 (]: On model.retail.mart_top5_products_per_category: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.mart_top5_products_per_category"} */
+
+      drop table if exists "retail"."dw"."mart_top5_products_per_category__dbt_backup" cascade
+    
+[0m22:21:26.407216 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:26.408666 [debug] [Thread-1 (]: On model.retail.mart_top5_products_per_category: Close
+[0m22:21:26.409516 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'ead53887-33ed-494d-87ff-17af6a9daee0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d80b8f43ad0>]}
+[0m22:21:26.410378 [info ] [Thread-1 (]: 11 of 12 OK created sql table model dw.mart_top5_products_per_category ......... [[32mOK[0m in 0.04s]
+[0m22:21:26.412855 [debug] [Thread-1 (]: Finished running node model.retail.mart_top5_products_per_category
+[0m22:21:26.413812 [debug] [Thread-1 (]: Began running node model.retail.mart_top_customers
+[0m22:21:26.416646 [info ] [Thread-1 (]: 12 of 12 START sql table model dw.mart_top_customers ........................... [RUN]
+[0m22:21:26.417364 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.retail.mart_top5_products_per_category, now model.retail.mart_top_customers)
+[0m22:21:26.419241 [debug] [Thread-1 (]: Began compiling node model.retail.mart_top_customers
+[0m22:21:26.421487 [debug] [Thread-1 (]: Writing injected SQL for node "model.retail.mart_top_customers"
+[0m22:21:26.422272 [debug] [Thread-1 (]: Began executing node model.retail.mart_top_customers
+[0m22:21:26.425196 [debug] [Thread-1 (]: Writing runtime sql for node "model.retail.mart_top_customers"
+[0m22:21:26.426434 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_top_customers"
+[0m22:21:26.427346 [debug] [Thread-1 (]: On model.retail.mart_top_customers: BEGIN
+[0m22:21:26.427982 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:21:26.428813 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:26.429341 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_top_customers"
+[0m22:21:26.429873 [debug] [Thread-1 (]: On model.retail.mart_top_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.mart_top_customers"} */
+
+    
+
+    create  table
+      "retail"."dw"."mart_top_customers__dbt_tmp"
+  
+    
+    as (
+      select
+    c.customer_id,
+    c.customer_name,
+    c.region,
+    count(distinct f.order_id) as total_orders,
+    sum(f.total_amount)        as total_spending
+from "retail"."dw"."fact_sales" f
+join "retail"."dw"."dim_customer" c on f.customer_id = c.customer_id
+group by 1, 2, 3
+order by total_spending desc
+    );
+    
+  
+[0m22:21:26.434703 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m22:21:26.436395 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_top_customers"
+[0m22:21:26.437151 [debug] [Thread-1 (]: On model.retail.mart_top_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.mart_top_customers"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE database_name = 'retail'
+      AND schema_name = 'dw'
+      AND table_name = 'mart_top_customers'
+  
+[0m22:21:26.438657 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:26.441720 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_top_customers"
+[0m22:21:26.442285 [debug] [Thread-1 (]: On model.retail.mart_top_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.mart_top_customers"} */
+alter table "retail"."dw"."mart_top_customers" rename to "mart_top_customers__dbt_backup"
+[0m22:21:26.443255 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m22:21:26.445216 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_top_customers"
+[0m22:21:26.445730 [debug] [Thread-1 (]: On model.retail.mart_top_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.mart_top_customers"} */
+alter table "retail"."dw"."mart_top_customers__dbt_tmp" rename to "mart_top_customers"
+[0m22:21:26.446560 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m22:21:26.448132 [debug] [Thread-1 (]: On model.retail.mart_top_customers: COMMIT
+[0m22:21:26.448642 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_top_customers"
+[0m22:21:26.449145 [debug] [Thread-1 (]: On model.retail.mart_top_customers: COMMIT
+[0m22:21:26.452461 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m22:21:26.454036 [debug] [Thread-1 (]: Using duckdb connection "model.retail.mart_top_customers"
+[0m22:21:26.454551 [debug] [Thread-1 (]: On model.retail.mart_top_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "model.retail.mart_top_customers"} */
+
+      drop table if exists "retail"."dw"."mart_top_customers__dbt_backup" cascade
+    
+[0m22:21:26.458159 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m22:21:26.460214 [debug] [Thread-1 (]: On model.retail.mart_top_customers: Close
+[0m22:21:26.460894 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'ead53887-33ed-494d-87ff-17af6a9daee0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d80b8f43bf0>]}
+[0m22:21:26.461710 [info ] [Thread-1 (]: 12 of 12 OK created sql table model dw.mart_top_customers ...................... [[32mOK[0m in 0.04s]
+[0m22:21:26.462700 [debug] [Thread-1 (]: Finished running node model.retail.mart_top_customers
+[0m22:21:26.465490 [debug] [MainThread]: Using duckdb connection "master"
+[0m22:21:26.466204 [debug] [MainThread]: On master: BEGIN
+[0m22:21:26.466895 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m22:21:26.467815 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m22:21:26.468299 [debug] [MainThread]: On master: COMMIT
+[0m22:21:26.468732 [debug] [MainThread]: Using duckdb connection "master"
+[0m22:21:26.469414 [debug] [MainThread]: On master: COMMIT
+[0m22:21:26.470480 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m22:21:26.471248 [debug] [MainThread]: On master: Close
+[0m22:21:26.471815 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m22:21:26.472247 [debug] [MainThread]: Connection 'model.retail.mart_top_customers' was properly closed.
+[0m22:21:26.472795 [info ] [MainThread]: 
+[0m22:21:26.473341 [info ] [MainThread]: Finished running 9 table models, 3 view models in 0 hours 0 minutes and 1.26 seconds (1.26s).
+[0m22:21:26.475776 [debug] [MainThread]: Command end result
+[0m22:21:26.531156 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/RekDat-Lab/dbt/target/manifest.json
+[0m22:21:26.534841 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/RekDat-Lab/dbt/target/semantic_manifest.json
+[0m22:21:26.538128 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/RekDat-Lab/dbt/target/osi_document.json
+[0m22:21:26.551101 [debug] [MainThread]: Wrote artifact RunExecutionResult to /workspaces/RekDat-Lab/dbt/target/run_results.json
+[0m22:21:26.551543 [info ] [MainThread]: 
+[0m22:21:26.552156 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m22:21:26.552680 [info ] [MainThread]: 
+[0m22:21:26.553261 [info ] [MainThread]: Done. PASS=12 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=12
+[0m22:21:26.554501 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 2.796615, "process_in_blocks": "57168", "process_kernel_time": 0.543883, "process_mem_max_rss": "227484", "process_out_blocks": "3504", "process_user_time": 5.14109}
+[0m22:21:26.555136 [debug] [MainThread]: Command `dbt run` succeeded at 22:21:26.555021 after 2.80 seconds
+[0m22:21:26.555624 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d80b8f43bf0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d80b81fbb30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d80b81fb890>]}
+[0m22:21:26.556128 [debug] [MainThread]: Flushing usage events
+[0m22:21:27.838202 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:21:32.334117 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x717d1c057a10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x717d1de991d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x717d1a653b10>]}
+
+
+============================== 22:21:32.340489 | afbba12f-db19-4d56-a492-8bc9e8bccc0c ==============================
+[0m22:21:32.340489 [info ] [MainThread]: Running with dbt=1.12.7
+[0m22:21:32.341629 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'indirect_selection': 'eager', 'log_format': 'default', 'fail_fast': 'False', 'printer_width': '80', 'profiles_dir': '.', 'introspect': 'True', 'static_parser': 'True', 'write_json': 'True', 'invocation_command': 'dbt test --profiles-dir .', 'log_cache_events': 'False', 'partial_parse': 'True', 'target_path': 'None', 'use_experimental_parser': 'False', 'warn_error': 'None', 'debug': 'False', 'log_path': '/workspaces/RekDat-Lab/dbt/logs', 'hints_enabled': 'True', 'send_anonymous_usage_stats': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'empty': 'None', 'cache_selected_only': 'False', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'use_colors': 'True', 'quiet': 'False'}
+[0m22:21:32.714343 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'afbba12f-db19-4d56-a492-8bc9e8bccc0c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x717d159ce2c0>]}
+[0m22:21:32.807484 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'afbba12f-db19-4d56-a492-8bc9e8bccc0c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x717d1a7f29c0>]}
+[0m22:21:32.810111 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m22:21:32.954357 [debug] [MainThread]: checksum: 32440183264042f6473e8c458ea3846c7eaf1882feef33a0ae42aafd9a4ecf74, vars: {}, profile: retail, target: dev, version: 1.12.7
+[0m22:21:33.143150 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m22:21:33.143650 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m22:21:33.144108 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m22:21:33.155948 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'afbba12f-db19-4d56-a492-8bc9e8bccc0c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x717d15828b50>]}
+[0m22:21:33.354449 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/RekDat-Lab/dbt/target/manifest.json
+[0m22:21:33.356668 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/RekDat-Lab/dbt/target/semantic_manifest.json
+[0m22:21:33.369977 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/RekDat-Lab/dbt/target/osi_document.json
+[0m22:21:33.436832 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'afbba12f-db19-4d56-a492-8bc9e8bccc0c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x717d153074d0>]}
+[0m22:21:33.437515 [info ] [MainThread]: Found 12 models, 18 data tests, 3 sources, 513 macros
+[0m22:21:33.438126 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'afbba12f-db19-4d56-a492-8bc9e8bccc0c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x717d15112510>]}
+[0m22:21:33.441362 [info ] [MainThread]: 
+[0m22:21:33.441941 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m22:21:33.442530 [info ] [MainThread]: 
+[0m22:21:33.443327 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m22:21:33.451637 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_retail_dw'
+[0m22:21:33.493315 [debug] [ThreadPool]: Using duckdb connection "list_retail_dw"
+[0m22:21:33.493850 [debug] [ThreadPool]: On list_retail_dw: BEGIN
+[0m22:21:33.494375 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m22:21:33.527715 [debug] [ThreadPool]: SQL status: OK in 0.033 seconds
+[0m22:21:33.528289 [debug] [ThreadPool]: Using duckdb connection "list_retail_dw"
+[0m22:21:33.530194 [debug] [ThreadPool]: On list_retail_dw: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "connection_name": "list_retail_dw"} */
+select
+      'retail' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'dw'
+    and lower(table_catalog) = 'retail'
+  
+[0m22:21:33.547191 [debug] [ThreadPool]: SQL status: OK in 0.015 seconds
+[0m22:21:33.549070 [debug] [ThreadPool]: On list_retail_dw: ROLLBACK
+[0m22:21:33.549726 [debug] [ThreadPool]: On list_retail_dw: Close
+[0m22:21:33.550539 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_retail_dw, now list_retail_staging)
+[0m22:21:33.553269 [debug] [ThreadPool]: Using duckdb connection "list_retail_staging"
+[0m22:21:33.553775 [debug] [ThreadPool]: On list_retail_staging: BEGIN
+[0m22:21:33.554271 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m22:21:33.554903 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m22:21:33.555408 [debug] [ThreadPool]: Using duckdb connection "list_retail_staging"
+[0m22:21:33.555836 [debug] [ThreadPool]: On list_retail_staging: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "connection_name": "list_retail_staging"} */
+select
+      'retail' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'staging'
+    and lower(table_catalog) = 'retail'
+  
+[0m22:21:33.558026 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m22:21:33.559310 [debug] [ThreadPool]: On list_retail_staging: ROLLBACK
+[0m22:21:33.559912 [debug] [ThreadPool]: On list_retail_staging: Close
+[0m22:21:33.561372 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'afbba12f-db19-4d56-a492-8bc9e8bccc0c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x717d151636c0>]}
+[0m22:21:33.561958 [debug] [MainThread]: Using duckdb connection "master"
+[0m22:21:33.562442 [debug] [MainThread]: On master: BEGIN
+[0m22:21:33.562822 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m22:21:33.563612 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m22:21:33.564054 [debug] [MainThread]: On master: COMMIT
+[0m22:21:33.564486 [debug] [MainThread]: Using duckdb connection "master"
+[0m22:21:33.564976 [debug] [MainThread]: On master: COMMIT
+[0m22:21:33.565690 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m22:21:33.566176 [debug] [MainThread]: On master: Close
+[0m22:21:33.568816 [debug] [Thread-1 (]: Began running node test.retail.assert_fact_amount_is_positive
+[0m22:21:33.569418 [info ] [Thread-1 (]: 1 of 18 START test assert_fact_amount_is_positive .............................. [RUN]
+[0m22:21:33.570087 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_retail_staging, now test.retail.assert_fact_amount_is_positive)
+[0m22:21:33.570574 [debug] [Thread-1 (]: Began compiling node test.retail.assert_fact_amount_is_positive
+[0m22:21:33.577938 [debug] [Thread-1 (]: Writing injected SQL for node "test.retail.assert_fact_amount_is_positive"
+[0m22:21:33.578725 [debug] [Thread-1 (]: Began executing node test.retail.assert_fact_amount_is_positive
+[0m22:21:33.579730 [debug] [Thread-1 (]: Using duckdb connection "test.retail.assert_fact_amount_is_positive"
+[0m22:21:33.580466 [debug] [Thread-1 (]: On test.retail.assert_fact_amount_is_positive: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "test.retail.assert_fact_amount_is_positive"} */
+select database_name, type from duckdb_databases()
+[0m22:21:33.581196 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:21:33.582552 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:33.584571 [debug] [Thread-1 (]: Using duckdb connection "test.retail.assert_fact_amount_is_positive"
+[0m22:21:33.585379 [debug] [Thread-1 (]: On test.retail.assert_fact_amount_is_positive: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "test.retail.assert_fact_amount_is_positive"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('retail')
+                      and lower(schema_name) = lower('dbt_test__audit')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m22:21:33.586968 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:33.614319 [debug] [Thread-1 (]: Writing runtime sql for node "test.retail.assert_fact_amount_is_positive"
+[0m22:21:33.615185 [debug] [Thread-1 (]: Using duckdb connection "test.retail.assert_fact_amount_is_positive"
+[0m22:21:33.615729 [debug] [Thread-1 (]: On test.retail.assert_fact_amount_is_positive: BEGIN
+[0m22:21:33.616473 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m22:21:33.616956 [debug] [Thread-1 (]: Using duckdb connection "test.retail.assert_fact_amount_is_positive"
+[0m22:21:33.617553 [debug] [Thread-1 (]: On test.retail.assert_fact_amount_is_positive: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "test.retail.assert_fact_amount_is_positive"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  -- A "singular" test: any row returned = test FAILS.
+select *
+from "retail"."dw"."fact_sales"
+where total_amount < 0
+   or price is null
+  
+  
+      
+    ) dbt_internal_test
+[0m22:21:33.619933 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m22:21:33.625468 [debug] [Thread-1 (]: On test.retail.assert_fact_amount_is_positive: ROLLBACK
+[0m22:21:33.626343 [debug] [Thread-1 (]: On test.retail.assert_fact_amount_is_positive: Close
+[0m22:21:33.627126 [info ] [Thread-1 (]: 1 of 18 PASS assert_fact_amount_is_positive .................................... [[32mPASS[0m in 0.06s]
+[0m22:21:33.627918 [debug] [Thread-1 (]: Finished running node test.retail.assert_fact_amount_is_positive
+[0m22:21:33.628489 [debug] [Thread-1 (]: Began running node test.retail.not_null_dim_customer_customer_id.9775012dfc
+[0m22:21:33.629255 [info ] [Thread-1 (]: 2 of 18 START test not_null_dim_customer_customer_id ........................... [RUN]
+[0m22:21:33.630082 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.retail.assert_fact_amount_is_positive, now test.retail.not_null_dim_customer_customer_id.9775012dfc)
+[0m22:21:33.630573 [debug] [Thread-1 (]: Began compiling node test.retail.not_null_dim_customer_customer_id.9775012dfc
+[0m22:21:33.645443 [debug] [Thread-1 (]: Writing injected SQL for node "test.retail.not_null_dim_customer_customer_id.9775012dfc"
+[0m22:21:33.646473 [debug] [Thread-1 (]: Began executing node test.retail.not_null_dim_customer_customer_id.9775012dfc
+[0m22:21:33.648945 [debug] [Thread-1 (]: Writing runtime sql for node "test.retail.not_null_dim_customer_customer_id.9775012dfc"
+[0m22:21:33.650028 [debug] [Thread-1 (]: Using duckdb connection "test.retail.not_null_dim_customer_customer_id.9775012dfc"
+[0m22:21:33.650773 [debug] [Thread-1 (]: On test.retail.not_null_dim_customer_customer_id.9775012dfc: BEGIN
+[0m22:21:33.651377 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:21:33.652168 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:33.652654 [debug] [Thread-1 (]: Using duckdb connection "test.retail.not_null_dim_customer_customer_id.9775012dfc"
+[0m22:21:33.653162 [debug] [Thread-1 (]: On test.retail.not_null_dim_customer_customer_id.9775012dfc: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "test.retail.not_null_dim_customer_customer_id.9775012dfc"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select customer_id
+from "retail"."dw"."dim_customer"
+where customer_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m22:21:33.654597 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:33.656104 [debug] [Thread-1 (]: On test.retail.not_null_dim_customer_customer_id.9775012dfc: ROLLBACK
+[0m22:21:33.656776 [debug] [Thread-1 (]: On test.retail.not_null_dim_customer_customer_id.9775012dfc: Close
+[0m22:21:33.657521 [info ] [Thread-1 (]: 2 of 18 PASS not_null_dim_customer_customer_id ................................. [[32mPASS[0m in 0.03s]
+[0m22:21:33.658317 [debug] [Thread-1 (]: Finished running node test.retail.not_null_dim_customer_customer_id.9775012dfc
+[0m22:21:33.658915 [debug] [Thread-1 (]: Began running node test.retail.not_null_dim_date_date_key.881d0a31b6
+[0m22:21:33.659627 [info ] [Thread-1 (]: 3 of 18 START test not_null_dim_date_date_key .................................. [RUN]
+[0m22:21:33.660510 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.retail.not_null_dim_customer_customer_id.9775012dfc, now test.retail.not_null_dim_date_date_key.881d0a31b6)
+[0m22:21:33.661289 [debug] [Thread-1 (]: Began compiling node test.retail.not_null_dim_date_date_key.881d0a31b6
+[0m22:21:33.671965 [debug] [Thread-1 (]: Writing injected SQL for node "test.retail.not_null_dim_date_date_key.881d0a31b6"
+[0m22:21:33.672963 [debug] [Thread-1 (]: Began executing node test.retail.not_null_dim_date_date_key.881d0a31b6
+[0m22:21:33.675383 [debug] [Thread-1 (]: Writing runtime sql for node "test.retail.not_null_dim_date_date_key.881d0a31b6"
+[0m22:21:33.676499 [debug] [Thread-1 (]: Using duckdb connection "test.retail.not_null_dim_date_date_key.881d0a31b6"
+[0m22:21:33.677321 [debug] [Thread-1 (]: On test.retail.not_null_dim_date_date_key.881d0a31b6: BEGIN
+[0m22:21:33.678064 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:21:33.679186 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:33.679930 [debug] [Thread-1 (]: Using duckdb connection "test.retail.not_null_dim_date_date_key.881d0a31b6"
+[0m22:21:33.680680 [debug] [Thread-1 (]: On test.retail.not_null_dim_date_date_key.881d0a31b6: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "test.retail.not_null_dim_date_date_key.881d0a31b6"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select date_key
+from "retail"."dw"."dim_date"
+where date_key is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m22:21:33.682635 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:33.684899 [debug] [Thread-1 (]: On test.retail.not_null_dim_date_date_key.881d0a31b6: ROLLBACK
+[0m22:21:33.686019 [debug] [Thread-1 (]: On test.retail.not_null_dim_date_date_key.881d0a31b6: Close
+[0m22:21:33.687080 [info ] [Thread-1 (]: 3 of 18 PASS not_null_dim_date_date_key ........................................ [[32mPASS[0m in 0.03s]
+[0m22:21:33.688229 [debug] [Thread-1 (]: Finished running node test.retail.not_null_dim_date_date_key.881d0a31b6
+[0m22:21:33.688908 [debug] [Thread-1 (]: Began running node test.retail.not_null_dim_product_product_id.02b1f06816
+[0m22:21:33.689468 [info ] [Thread-1 (]: 4 of 18 START test not_null_dim_product_product_id ............................. [RUN]
+[0m22:21:33.690116 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.retail.not_null_dim_date_date_key.881d0a31b6, now test.retail.not_null_dim_product_product_id.02b1f06816)
+[0m22:21:33.690614 [debug] [Thread-1 (]: Began compiling node test.retail.not_null_dim_product_product_id.02b1f06816
+[0m22:21:33.698750 [debug] [Thread-1 (]: Writing injected SQL for node "test.retail.not_null_dim_product_product_id.02b1f06816"
+[0m22:21:33.699712 [debug] [Thread-1 (]: Began executing node test.retail.not_null_dim_product_product_id.02b1f06816
+[0m22:21:33.701952 [debug] [Thread-1 (]: Writing runtime sql for node "test.retail.not_null_dim_product_product_id.02b1f06816"
+[0m22:21:33.703131 [debug] [Thread-1 (]: Using duckdb connection "test.retail.not_null_dim_product_product_id.02b1f06816"
+[0m22:21:33.703924 [debug] [Thread-1 (]: On test.retail.not_null_dim_product_product_id.02b1f06816: BEGIN
+[0m22:21:33.704715 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:21:33.705630 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:33.706284 [debug] [Thread-1 (]: Using duckdb connection "test.retail.not_null_dim_product_product_id.02b1f06816"
+[0m22:21:33.706938 [debug] [Thread-1 (]: On test.retail.not_null_dim_product_product_id.02b1f06816: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "test.retail.not_null_dim_product_product_id.02b1f06816"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select product_id
+from "retail"."dw"."dim_product"
+where product_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m22:21:33.708626 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:33.710534 [debug] [Thread-1 (]: On test.retail.not_null_dim_product_product_id.02b1f06816: ROLLBACK
+[0m22:21:33.711404 [debug] [Thread-1 (]: On test.retail.not_null_dim_product_product_id.02b1f06816: Close
+[0m22:21:33.712303 [info ] [Thread-1 (]: 4 of 18 PASS not_null_dim_product_product_id ................................... [[32mPASS[0m in 0.02s]
+[0m22:21:33.713326 [debug] [Thread-1 (]: Finished running node test.retail.not_null_dim_product_product_id.02b1f06816
+[0m22:21:33.714043 [debug] [Thread-1 (]: Began running node test.retail.not_null_fact_sales_customer_id.39febb61fd
+[0m22:21:33.714729 [info ] [Thread-1 (]: 5 of 18 START test not_null_fact_sales_customer_id ............................. [RUN]
+[0m22:21:33.715546 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.retail.not_null_dim_product_product_id.02b1f06816, now test.retail.not_null_fact_sales_customer_id.39febb61fd)
+[0m22:21:33.716177 [debug] [Thread-1 (]: Began compiling node test.retail.not_null_fact_sales_customer_id.39febb61fd
+[0m22:21:33.724255 [debug] [Thread-1 (]: Writing injected SQL for node "test.retail.not_null_fact_sales_customer_id.39febb61fd"
+[0m22:21:33.724982 [debug] [Thread-1 (]: Began executing node test.retail.not_null_fact_sales_customer_id.39febb61fd
+[0m22:21:33.726466 [debug] [Thread-1 (]: Writing runtime sql for node "test.retail.not_null_fact_sales_customer_id.39febb61fd"
+[0m22:21:33.727232 [debug] [Thread-1 (]: Using duckdb connection "test.retail.not_null_fact_sales_customer_id.39febb61fd"
+[0m22:21:33.727750 [debug] [Thread-1 (]: On test.retail.not_null_fact_sales_customer_id.39febb61fd: BEGIN
+[0m22:21:33.728245 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:21:33.729204 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:33.729899 [debug] [Thread-1 (]: Using duckdb connection "test.retail.not_null_fact_sales_customer_id.39febb61fd"
+[0m22:21:33.730642 [debug] [Thread-1 (]: On test.retail.not_null_fact_sales_customer_id.39febb61fd: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "test.retail.not_null_fact_sales_customer_id.39febb61fd"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select customer_id
+from "retail"."dw"."fact_sales"
+where customer_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m22:21:33.732326 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:33.734360 [debug] [Thread-1 (]: On test.retail.not_null_fact_sales_customer_id.39febb61fd: ROLLBACK
+[0m22:21:33.735066 [debug] [Thread-1 (]: On test.retail.not_null_fact_sales_customer_id.39febb61fd: Close
+[0m22:21:33.735739 [info ] [Thread-1 (]: 5 of 18 PASS not_null_fact_sales_customer_id ................................... [[32mPASS[0m in 0.02s]
+[0m22:21:33.736527 [debug] [Thread-1 (]: Finished running node test.retail.not_null_fact_sales_customer_id.39febb61fd
+[0m22:21:33.737068 [debug] [Thread-1 (]: Began running node test.retail.not_null_fact_sales_date_key.5bcf660bf4
+[0m22:21:33.737645 [info ] [Thread-1 (]: 6 of 18 START test not_null_fact_sales_date_key ................................ [RUN]
+[0m22:21:33.738285 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.retail.not_null_fact_sales_customer_id.39febb61fd, now test.retail.not_null_fact_sales_date_key.5bcf660bf4)
+[0m22:21:33.738760 [debug] [Thread-1 (]: Began compiling node test.retail.not_null_fact_sales_date_key.5bcf660bf4
+[0m22:21:33.745281 [debug] [Thread-1 (]: Writing injected SQL for node "test.retail.not_null_fact_sales_date_key.5bcf660bf4"
+[0m22:21:33.747185 [debug] [Thread-1 (]: Began executing node test.retail.not_null_fact_sales_date_key.5bcf660bf4
+[0m22:21:33.749128 [debug] [Thread-1 (]: Writing runtime sql for node "test.retail.not_null_fact_sales_date_key.5bcf660bf4"
+[0m22:21:33.749925 [debug] [Thread-1 (]: Using duckdb connection "test.retail.not_null_fact_sales_date_key.5bcf660bf4"
+[0m22:21:33.750744 [debug] [Thread-1 (]: On test.retail.not_null_fact_sales_date_key.5bcf660bf4: BEGIN
+[0m22:21:33.751434 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:21:33.752430 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:33.754039 [debug] [Thread-1 (]: Using duckdb connection "test.retail.not_null_fact_sales_date_key.5bcf660bf4"
+[0m22:21:33.754665 [debug] [Thread-1 (]: On test.retail.not_null_fact_sales_date_key.5bcf660bf4: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "test.retail.not_null_fact_sales_date_key.5bcf660bf4"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select date_key
+from "retail"."dw"."fact_sales"
+where date_key is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m22:21:33.756204 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:33.758086 [debug] [Thread-1 (]: On test.retail.not_null_fact_sales_date_key.5bcf660bf4: ROLLBACK
+[0m22:21:33.759207 [debug] [Thread-1 (]: On test.retail.not_null_fact_sales_date_key.5bcf660bf4: Close
+[0m22:21:33.760098 [info ] [Thread-1 (]: 6 of 18 PASS not_null_fact_sales_date_key ...................................... [[32mPASS[0m in 0.02s]
+[0m22:21:33.761041 [debug] [Thread-1 (]: Finished running node test.retail.not_null_fact_sales_date_key.5bcf660bf4
+[0m22:21:33.761726 [debug] [Thread-1 (]: Began running node test.retail.not_null_fact_sales_order_id.f6f073d70b
+[0m22:21:33.762445 [info ] [Thread-1 (]: 7 of 18 START test not_null_fact_sales_order_id ................................ [RUN]
+[0m22:21:33.763368 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.retail.not_null_fact_sales_date_key.5bcf660bf4, now test.retail.not_null_fact_sales_order_id.f6f073d70b)
+[0m22:21:33.765128 [debug] [Thread-1 (]: Began compiling node test.retail.not_null_fact_sales_order_id.f6f073d70b
+[0m22:21:33.782463 [debug] [Thread-1 (]: Writing injected SQL for node "test.retail.not_null_fact_sales_order_id.f6f073d70b"
+[0m22:21:33.783894 [debug] [Thread-1 (]: Began executing node test.retail.not_null_fact_sales_order_id.f6f073d70b
+[0m22:21:33.786570 [debug] [Thread-1 (]: Writing runtime sql for node "test.retail.not_null_fact_sales_order_id.f6f073d70b"
+[0m22:21:33.788057 [debug] [Thread-1 (]: Using duckdb connection "test.retail.not_null_fact_sales_order_id.f6f073d70b"
+[0m22:21:33.788839 [debug] [Thread-1 (]: On test.retail.not_null_fact_sales_order_id.f6f073d70b: BEGIN
+[0m22:21:33.789760 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:21:33.791238 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:33.791895 [debug] [Thread-1 (]: Using duckdb connection "test.retail.not_null_fact_sales_order_id.f6f073d70b"
+[0m22:21:33.792576 [debug] [Thread-1 (]: On test.retail.not_null_fact_sales_order_id.f6f073d70b: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "test.retail.not_null_fact_sales_order_id.f6f073d70b"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select order_id
+from "retail"."dw"."fact_sales"
+where order_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m22:21:33.794552 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:33.797020 [debug] [Thread-1 (]: On test.retail.not_null_fact_sales_order_id.f6f073d70b: ROLLBACK
+[0m22:21:33.798246 [debug] [Thread-1 (]: On test.retail.not_null_fact_sales_order_id.f6f073d70b: Close
+[0m22:21:33.799444 [info ] [Thread-1 (]: 7 of 18 PASS not_null_fact_sales_order_id ...................................... [[32mPASS[0m in 0.04s]
+[0m22:21:33.800897 [debug] [Thread-1 (]: Finished running node test.retail.not_null_fact_sales_order_id.f6f073d70b
+[0m22:21:33.801838 [debug] [Thread-1 (]: Began running node test.retail.not_null_fact_sales_product_id.39101802a8
+[0m22:21:33.802789 [info ] [Thread-1 (]: 8 of 18 START test not_null_fact_sales_product_id .............................. [RUN]
+[0m22:21:33.803942 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.retail.not_null_fact_sales_order_id.f6f073d70b, now test.retail.not_null_fact_sales_product_id.39101802a8)
+[0m22:21:33.804853 [debug] [Thread-1 (]: Began compiling node test.retail.not_null_fact_sales_product_id.39101802a8
+[0m22:21:33.818487 [debug] [Thread-1 (]: Writing injected SQL for node "test.retail.not_null_fact_sales_product_id.39101802a8"
+[0m22:21:33.819876 [debug] [Thread-1 (]: Began executing node test.retail.not_null_fact_sales_product_id.39101802a8
+[0m22:21:33.822227 [debug] [Thread-1 (]: Writing runtime sql for node "test.retail.not_null_fact_sales_product_id.39101802a8"
+[0m22:21:33.823589 [debug] [Thread-1 (]: Using duckdb connection "test.retail.not_null_fact_sales_product_id.39101802a8"
+[0m22:21:33.824321 [debug] [Thread-1 (]: On test.retail.not_null_fact_sales_product_id.39101802a8: BEGIN
+[0m22:21:33.825031 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:21:33.826240 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:33.827134 [debug] [Thread-1 (]: Using duckdb connection "test.retail.not_null_fact_sales_product_id.39101802a8"
+[0m22:21:33.828022 [debug] [Thread-1 (]: On test.retail.not_null_fact_sales_product_id.39101802a8: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "test.retail.not_null_fact_sales_product_id.39101802a8"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select product_id
+from "retail"."dw"."fact_sales"
+where product_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m22:21:33.829812 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:33.832300 [debug] [Thread-1 (]: On test.retail.not_null_fact_sales_product_id.39101802a8: ROLLBACK
+[0m22:21:33.833241 [debug] [Thread-1 (]: On test.retail.not_null_fact_sales_product_id.39101802a8: Close
+[0m22:21:33.834511 [info ] [Thread-1 (]: 8 of 18 PASS not_null_fact_sales_product_id .................................... [[32mPASS[0m in 0.03s]
+[0m22:21:33.835839 [debug] [Thread-1 (]: Finished running node test.retail.not_null_fact_sales_product_id.39101802a8
+[0m22:21:33.836824 [debug] [Thread-1 (]: Began running node test.retail.not_null_stg_sales_order_date.c25c86fb8d
+[0m22:21:33.837740 [info ] [Thread-1 (]: 9 of 18 START test not_null_stg_sales_order_date ............................... [RUN]
+[0m22:21:33.838788 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.retail.not_null_fact_sales_product_id.39101802a8, now test.retail.not_null_stg_sales_order_date.c25c86fb8d)
+[0m22:21:33.839941 [debug] [Thread-1 (]: Began compiling node test.retail.not_null_stg_sales_order_date.c25c86fb8d
+[0m22:21:33.852728 [debug] [Thread-1 (]: Writing injected SQL for node "test.retail.not_null_stg_sales_order_date.c25c86fb8d"
+[0m22:21:33.853874 [debug] [Thread-1 (]: Began executing node test.retail.not_null_stg_sales_order_date.c25c86fb8d
+[0m22:21:33.855823 [debug] [Thread-1 (]: Writing runtime sql for node "test.retail.not_null_stg_sales_order_date.c25c86fb8d"
+[0m22:21:33.856821 [debug] [Thread-1 (]: Using duckdb connection "test.retail.not_null_stg_sales_order_date.c25c86fb8d"
+[0m22:21:33.857525 [debug] [Thread-1 (]: On test.retail.not_null_stg_sales_order_date.c25c86fb8d: BEGIN
+[0m22:21:33.858158 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:21:33.859178 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:33.859830 [debug] [Thread-1 (]: Using duckdb connection "test.retail.not_null_stg_sales_order_date.c25c86fb8d"
+[0m22:21:33.860520 [debug] [Thread-1 (]: On test.retail.not_null_stg_sales_order_date.c25c86fb8d: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "test.retail.not_null_stg_sales_order_date.c25c86fb8d"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select order_date
+from "retail"."staging"."stg_sales"
+where order_date is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m22:21:33.867569 [debug] [Thread-1 (]: SQL status: OK in 0.006 seconds
+[0m22:21:33.869761 [debug] [Thread-1 (]: On test.retail.not_null_stg_sales_order_date.c25c86fb8d: ROLLBACK
+[0m22:21:33.870726 [debug] [Thread-1 (]: On test.retail.not_null_stg_sales_order_date.c25c86fb8d: Close
+[0m22:21:33.871740 [warn ] [Thread-1 (]: 9 of 18 WARN 1 not_null_stg_sales_order_date ................................... [[33mWARN 1[0m in 0.03s]
+[0m22:21:33.872752 [debug] [Thread-1 (]: Finished running node test.retail.not_null_stg_sales_order_date.c25c86fb8d
+[0m22:21:33.873529 [debug] [Thread-1 (]: Began running node test.retail.not_null_stg_sales_order_id.5d52c19c3b
+[0m22:21:33.874311 [info ] [Thread-1 (]: 10 of 18 START test not_null_stg_sales_order_id ................................ [RUN]
+[0m22:21:33.875016 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.retail.not_null_stg_sales_order_date.c25c86fb8d, now test.retail.not_null_stg_sales_order_id.5d52c19c3b)
+[0m22:21:33.875737 [debug] [Thread-1 (]: Began compiling node test.retail.not_null_stg_sales_order_id.5d52c19c3b
+[0m22:21:33.883917 [debug] [Thread-1 (]: Writing injected SQL for node "test.retail.not_null_stg_sales_order_id.5d52c19c3b"
+[0m22:21:33.884825 [debug] [Thread-1 (]: Began executing node test.retail.not_null_stg_sales_order_id.5d52c19c3b
+[0m22:21:33.886372 [debug] [Thread-1 (]: Writing runtime sql for node "test.retail.not_null_stg_sales_order_id.5d52c19c3b"
+[0m22:21:33.887223 [debug] [Thread-1 (]: Using duckdb connection "test.retail.not_null_stg_sales_order_id.5d52c19c3b"
+[0m22:21:33.887711 [debug] [Thread-1 (]: On test.retail.not_null_stg_sales_order_id.5d52c19c3b: BEGIN
+[0m22:21:33.888209 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:21:33.888881 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:33.889408 [debug] [Thread-1 (]: Using duckdb connection "test.retail.not_null_stg_sales_order_id.5d52c19c3b"
+[0m22:21:33.889888 [debug] [Thread-1 (]: On test.retail.not_null_stg_sales_order_id.5d52c19c3b: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "test.retail.not_null_stg_sales_order_id.5d52c19c3b"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select order_id
+from "retail"."staging"."stg_sales"
+where order_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m22:21:33.892261 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m22:21:33.894081 [debug] [Thread-1 (]: On test.retail.not_null_stg_sales_order_id.5d52c19c3b: ROLLBACK
+[0m22:21:33.894895 [debug] [Thread-1 (]: On test.retail.not_null_stg_sales_order_id.5d52c19c3b: Close
+[0m22:21:33.895753 [info ] [Thread-1 (]: 10 of 18 PASS not_null_stg_sales_order_id ...................................... [[32mPASS[0m in 0.02s]
+[0m22:21:33.896649 [debug] [Thread-1 (]: Finished running node test.retail.not_null_stg_sales_order_id.5d52c19c3b
+[0m22:21:33.897383 [debug] [Thread-1 (]: Began running node test.retail.relationships_fact_sales_customer_id__customer_id__ref_dim_customer_.bcf71bd919
+[0m22:21:33.898120 [info ] [Thread-1 (]: 11 of 18 START test relationships_fact_sales_customer_id__customer_id__ref_dim_customer_  [RUN]
+[0m22:21:33.898877 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.retail.not_null_stg_sales_order_id.5d52c19c3b, now test.retail.relationships_fact_sales_customer_id__customer_id__ref_dim_customer_.bcf71bd919)
+[0m22:21:33.899584 [debug] [Thread-1 (]: Began compiling node test.retail.relationships_fact_sales_customer_id__customer_id__ref_dim_customer_.bcf71bd919
+[0m22:21:33.923876 [debug] [Thread-1 (]: Writing injected SQL for node "test.retail.relationships_fact_sales_customer_id__customer_id__ref_dim_customer_.bcf71bd919"
+[0m22:21:33.924953 [debug] [Thread-1 (]: Began executing node test.retail.relationships_fact_sales_customer_id__customer_id__ref_dim_customer_.bcf71bd919
+[0m22:21:33.926909 [debug] [Thread-1 (]: Writing runtime sql for node "test.retail.relationships_fact_sales_customer_id__customer_id__ref_dim_customer_.bcf71bd919"
+[0m22:21:33.927790 [debug] [Thread-1 (]: Using duckdb connection "test.retail.relationships_fact_sales_customer_id__customer_id__ref_dim_customer_.bcf71bd919"
+[0m22:21:33.928389 [debug] [Thread-1 (]: On test.retail.relationships_fact_sales_customer_id__customer_id__ref_dim_customer_.bcf71bd919: BEGIN
+[0m22:21:33.928869 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:21:33.929740 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:33.930281 [debug] [Thread-1 (]: Using duckdb connection "test.retail.relationships_fact_sales_customer_id__customer_id__ref_dim_customer_.bcf71bd919"
+[0m22:21:33.930835 [debug] [Thread-1 (]: On test.retail.relationships_fact_sales_customer_id__customer_id__ref_dim_customer_.bcf71bd919: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "test.retail.relationships_fact_sales_customer_id__customer_id__ref_dim_customer_.bcf71bd919"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with child as (
+    select customer_id as from_field
+    from "retail"."dw"."fact_sales"
+    where customer_id is not null
+),
+
+parent as (
+    select customer_id as to_field
+    from "retail"."dw"."dim_customer"
+)
+
+select
+    from_field
+
+from child
+left join parent
+    on child.from_field = parent.to_field
+
+where parent.to_field is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m22:21:33.933711 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m22:21:33.935330 [debug] [Thread-1 (]: On test.retail.relationships_fact_sales_customer_id__customer_id__ref_dim_customer_.bcf71bd919: ROLLBACK
+[0m22:21:33.936058 [debug] [Thread-1 (]: On test.retail.relationships_fact_sales_customer_id__customer_id__ref_dim_customer_.bcf71bd919: Close
+[0m22:21:33.936778 [info ] [Thread-1 (]: 11 of 18 PASS relationships_fact_sales_customer_id__customer_id__ref_dim_customer_  [[32mPASS[0m in 0.04s]
+[0m22:21:33.937626 [debug] [Thread-1 (]: Finished running node test.retail.relationships_fact_sales_customer_id__customer_id__ref_dim_customer_.bcf71bd919
+[0m22:21:33.938234 [debug] [Thread-1 (]: Began running node test.retail.relationships_fact_sales_date_key__date_key__ref_dim_date_.bb89620e8b
+[0m22:21:33.938821 [info ] [Thread-1 (]: 12 of 18 START test relationships_fact_sales_date_key__date_key__ref_dim_date_ . [RUN]
+[0m22:21:33.939487 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.retail.relationships_fact_sales_customer_id__customer_id__ref_dim_customer_.bcf71bd919, now test.retail.relationships_fact_sales_date_key__date_key__ref_dim_date_.bb89620e8b)
+[0m22:21:33.940016 [debug] [Thread-1 (]: Began compiling node test.retail.relationships_fact_sales_date_key__date_key__ref_dim_date_.bb89620e8b
+[0m22:21:33.953704 [debug] [Thread-1 (]: Writing injected SQL for node "test.retail.relationships_fact_sales_date_key__date_key__ref_dim_date_.bb89620e8b"
+[0m22:21:33.954499 [debug] [Thread-1 (]: Began executing node test.retail.relationships_fact_sales_date_key__date_key__ref_dim_date_.bb89620e8b
+[0m22:21:33.956011 [debug] [Thread-1 (]: Writing runtime sql for node "test.retail.relationships_fact_sales_date_key__date_key__ref_dim_date_.bb89620e8b"
+[0m22:21:33.956765 [debug] [Thread-1 (]: Using duckdb connection "test.retail.relationships_fact_sales_date_key__date_key__ref_dim_date_.bb89620e8b"
+[0m22:21:33.957295 [debug] [Thread-1 (]: On test.retail.relationships_fact_sales_date_key__date_key__ref_dim_date_.bb89620e8b: BEGIN
+[0m22:21:33.957756 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:21:33.958457 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:33.958932 [debug] [Thread-1 (]: Using duckdb connection "test.retail.relationships_fact_sales_date_key__date_key__ref_dim_date_.bb89620e8b"
+[0m22:21:33.959509 [debug] [Thread-1 (]: On test.retail.relationships_fact_sales_date_key__date_key__ref_dim_date_.bb89620e8b: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "test.retail.relationships_fact_sales_date_key__date_key__ref_dim_date_.bb89620e8b"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with child as (
+    select date_key as from_field
+    from "retail"."dw"."fact_sales"
+    where date_key is not null
+),
+
+parent as (
+    select date_key as to_field
+    from "retail"."dw"."dim_date"
+)
+
+select
+    from_field
+
+from child
+left join parent
+    on child.from_field = parent.to_field
+
+where parent.to_field is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m22:21:33.961794 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m22:21:33.963230 [debug] [Thread-1 (]: On test.retail.relationships_fact_sales_date_key__date_key__ref_dim_date_.bb89620e8b: ROLLBACK
+[0m22:21:33.963914 [debug] [Thread-1 (]: On test.retail.relationships_fact_sales_date_key__date_key__ref_dim_date_.bb89620e8b: Close
+[0m22:21:33.964613 [info ] [Thread-1 (]: 12 of 18 PASS relationships_fact_sales_date_key__date_key__ref_dim_date_ ....... [[32mPASS[0m in 0.03s]
+[0m22:21:33.965378 [debug] [Thread-1 (]: Finished running node test.retail.relationships_fact_sales_date_key__date_key__ref_dim_date_.bb89620e8b
+[0m22:21:33.965878 [debug] [Thread-1 (]: Began running node test.retail.relationships_fact_sales_product_id__product_id__ref_dim_product_.b833249307
+[0m22:21:33.966459 [info ] [Thread-1 (]: 13 of 18 START test relationships_fact_sales_product_id__product_id__ref_dim_product_  [RUN]
+[0m22:21:33.967080 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.retail.relationships_fact_sales_date_key__date_key__ref_dim_date_.bb89620e8b, now test.retail.relationships_fact_sales_product_id__product_id__ref_dim_product_.b833249307)
+[0m22:21:33.967589 [debug] [Thread-1 (]: Began compiling node test.retail.relationships_fact_sales_product_id__product_id__ref_dim_product_.b833249307
+[0m22:21:33.981391 [debug] [Thread-1 (]: Writing injected SQL for node "test.retail.relationships_fact_sales_product_id__product_id__ref_dim_product_.b833249307"
+[0m22:21:33.982133 [debug] [Thread-1 (]: Began executing node test.retail.relationships_fact_sales_product_id__product_id__ref_dim_product_.b833249307
+[0m22:21:33.983584 [debug] [Thread-1 (]: Writing runtime sql for node "test.retail.relationships_fact_sales_product_id__product_id__ref_dim_product_.b833249307"
+[0m22:21:33.984349 [debug] [Thread-1 (]: Using duckdb connection "test.retail.relationships_fact_sales_product_id__product_id__ref_dim_product_.b833249307"
+[0m22:21:33.984843 [debug] [Thread-1 (]: On test.retail.relationships_fact_sales_product_id__product_id__ref_dim_product_.b833249307: BEGIN
+[0m22:21:33.985342 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:21:33.986026 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:33.986514 [debug] [Thread-1 (]: Using duckdb connection "test.retail.relationships_fact_sales_product_id__product_id__ref_dim_product_.b833249307"
+[0m22:21:33.987042 [debug] [Thread-1 (]: On test.retail.relationships_fact_sales_product_id__product_id__ref_dim_product_.b833249307: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "test.retail.relationships_fact_sales_product_id__product_id__ref_dim_product_.b833249307"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with child as (
+    select product_id as from_field
+    from "retail"."dw"."fact_sales"
+    where product_id is not null
+),
+
+parent as (
+    select product_id as to_field
+    from "retail"."dw"."dim_product"
+)
+
+select
+    from_field
+
+from child
+left join parent
+    on child.from_field = parent.to_field
+
+where parent.to_field is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m22:21:33.989041 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:33.990422 [debug] [Thread-1 (]: On test.retail.relationships_fact_sales_product_id__product_id__ref_dim_product_.b833249307: ROLLBACK
+[0m22:21:33.991110 [debug] [Thread-1 (]: On test.retail.relationships_fact_sales_product_id__product_id__ref_dim_product_.b833249307: Close
+[0m22:21:33.991910 [info ] [Thread-1 (]: 13 of 18 PASS relationships_fact_sales_product_id__product_id__ref_dim_product_  [[32mPASS[0m in 0.02s]
+[0m22:21:33.992799 [debug] [Thread-1 (]: Finished running node test.retail.relationships_fact_sales_product_id__product_id__ref_dim_product_.b833249307
+[0m22:21:33.993445 [debug] [Thread-1 (]: Began running node test.retail.unique_dim_customer_customer_id.b42affccd1
+[0m22:21:33.994122 [info ] [Thread-1 (]: 14 of 18 START test unique_dim_customer_customer_id ............................ [RUN]
+[0m22:21:33.994775 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.retail.relationships_fact_sales_product_id__product_id__ref_dim_product_.b833249307, now test.retail.unique_dim_customer_customer_id.b42affccd1)
+[0m22:21:33.995353 [debug] [Thread-1 (]: Began compiling node test.retail.unique_dim_customer_customer_id.b42affccd1
+[0m22:21:34.008185 [debug] [Thread-1 (]: Writing injected SQL for node "test.retail.unique_dim_customer_customer_id.b42affccd1"
+[0m22:21:34.009138 [debug] [Thread-1 (]: Began executing node test.retail.unique_dim_customer_customer_id.b42affccd1
+[0m22:21:34.010946 [debug] [Thread-1 (]: Writing runtime sql for node "test.retail.unique_dim_customer_customer_id.b42affccd1"
+[0m22:21:34.011923 [debug] [Thread-1 (]: Using duckdb connection "test.retail.unique_dim_customer_customer_id.b42affccd1"
+[0m22:21:34.012553 [debug] [Thread-1 (]: On test.retail.unique_dim_customer_customer_id.b42affccd1: BEGIN
+[0m22:21:34.013148 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:21:34.014217 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:34.014779 [debug] [Thread-1 (]: Using duckdb connection "test.retail.unique_dim_customer_customer_id.b42affccd1"
+[0m22:21:34.015453 [debug] [Thread-1 (]: On test.retail.unique_dim_customer_customer_id.b42affccd1: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "test.retail.unique_dim_customer_customer_id.b42affccd1"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    customer_id as unique_field,
+    count(*) as n_records
+
+from "retail"."dw"."dim_customer"
+where customer_id is not null
+group by customer_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m22:21:34.017515 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:34.019215 [debug] [Thread-1 (]: On test.retail.unique_dim_customer_customer_id.b42affccd1: ROLLBACK
+[0m22:21:34.019892 [debug] [Thread-1 (]: On test.retail.unique_dim_customer_customer_id.b42affccd1: Close
+[0m22:21:34.020611 [info ] [Thread-1 (]: 14 of 18 PASS unique_dim_customer_customer_id .................................. [[32mPASS[0m in 0.03s]
+[0m22:21:34.021394 [debug] [Thread-1 (]: Finished running node test.retail.unique_dim_customer_customer_id.b42affccd1
+[0m22:21:34.021906 [debug] [Thread-1 (]: Began running node test.retail.unique_dim_date_date_key.0869fd48f9
+[0m22:21:34.022497 [info ] [Thread-1 (]: 15 of 18 START test unique_dim_date_date_key ................................... [RUN]
+[0m22:21:34.023114 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.retail.unique_dim_customer_customer_id.b42affccd1, now test.retail.unique_dim_date_date_key.0869fd48f9)
+[0m22:21:34.023594 [debug] [Thread-1 (]: Began compiling node test.retail.unique_dim_date_date_key.0869fd48f9
+[0m22:21:34.030836 [debug] [Thread-1 (]: Writing injected SQL for node "test.retail.unique_dim_date_date_key.0869fd48f9"
+[0m22:21:34.031670 [debug] [Thread-1 (]: Began executing node test.retail.unique_dim_date_date_key.0869fd48f9
+[0m22:21:34.033264 [debug] [Thread-1 (]: Writing runtime sql for node "test.retail.unique_dim_date_date_key.0869fd48f9"
+[0m22:21:34.034046 [debug] [Thread-1 (]: Using duckdb connection "test.retail.unique_dim_date_date_key.0869fd48f9"
+[0m22:21:34.034545 [debug] [Thread-1 (]: On test.retail.unique_dim_date_date_key.0869fd48f9: BEGIN
+[0m22:21:34.035038 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:21:34.035855 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:34.036367 [debug] [Thread-1 (]: Using duckdb connection "test.retail.unique_dim_date_date_key.0869fd48f9"
+[0m22:21:34.036857 [debug] [Thread-1 (]: On test.retail.unique_dim_date_date_key.0869fd48f9: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "test.retail.unique_dim_date_date_key.0869fd48f9"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    date_key as unique_field,
+    count(*) as n_records
+
+from "retail"."dw"."dim_date"
+where date_key is not null
+group by date_key
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m22:21:34.038605 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:34.040540 [debug] [Thread-1 (]: On test.retail.unique_dim_date_date_key.0869fd48f9: ROLLBACK
+[0m22:21:34.041509 [debug] [Thread-1 (]: On test.retail.unique_dim_date_date_key.0869fd48f9: Close
+[0m22:21:34.043501 [info ] [Thread-1 (]: 15 of 18 PASS unique_dim_date_date_key ......................................... [[32mPASS[0m in 0.02s]
+[0m22:21:34.044567 [debug] [Thread-1 (]: Finished running node test.retail.unique_dim_date_date_key.0869fd48f9
+[0m22:21:34.045610 [debug] [Thread-1 (]: Began running node test.retail.unique_dim_product_product_id.46495bf7fe
+[0m22:21:34.046177 [info ] [Thread-1 (]: 16 of 18 START test unique_dim_product_product_id .............................. [RUN]
+[0m22:21:34.046847 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.retail.unique_dim_date_date_key.0869fd48f9, now test.retail.unique_dim_product_product_id.46495bf7fe)
+[0m22:21:34.047609 [debug] [Thread-1 (]: Began compiling node test.retail.unique_dim_product_product_id.46495bf7fe
+[0m22:21:34.055526 [debug] [Thread-1 (]: Writing injected SQL for node "test.retail.unique_dim_product_product_id.46495bf7fe"
+[0m22:21:34.056286 [debug] [Thread-1 (]: Began executing node test.retail.unique_dim_product_product_id.46495bf7fe
+[0m22:21:34.057766 [debug] [Thread-1 (]: Writing runtime sql for node "test.retail.unique_dim_product_product_id.46495bf7fe"
+[0m22:21:34.058551 [debug] [Thread-1 (]: Using duckdb connection "test.retail.unique_dim_product_product_id.46495bf7fe"
+[0m22:21:34.059068 [debug] [Thread-1 (]: On test.retail.unique_dim_product_product_id.46495bf7fe: BEGIN
+[0m22:21:34.059554 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:21:34.060269 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:34.060760 [debug] [Thread-1 (]: Using duckdb connection "test.retail.unique_dim_product_product_id.46495bf7fe"
+[0m22:21:34.061297 [debug] [Thread-1 (]: On test.retail.unique_dim_product_product_id.46495bf7fe: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "test.retail.unique_dim_product_product_id.46495bf7fe"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    product_id as unique_field,
+    count(*) as n_records
+
+from "retail"."dw"."dim_product"
+where product_id is not null
+group by product_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m22:21:34.062905 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:34.064372 [debug] [Thread-1 (]: On test.retail.unique_dim_product_product_id.46495bf7fe: ROLLBACK
+[0m22:21:34.065069 [debug] [Thread-1 (]: On test.retail.unique_dim_product_product_id.46495bf7fe: Close
+[0m22:21:34.065745 [info ] [Thread-1 (]: 16 of 18 PASS unique_dim_product_product_id .................................... [[32mPASS[0m in 0.02s]
+[0m22:21:34.066519 [debug] [Thread-1 (]: Finished running node test.retail.unique_dim_product_product_id.46495bf7fe
+[0m22:21:34.067062 [debug] [Thread-1 (]: Began running node test.retail.unique_fact_sales_order_id.27d0b5b8b9
+[0m22:21:34.067617 [info ] [Thread-1 (]: 17 of 18 START test unique_fact_sales_order_id ................................. [RUN]
+[0m22:21:34.068316 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.retail.unique_dim_product_product_id.46495bf7fe, now test.retail.unique_fact_sales_order_id.27d0b5b8b9)
+[0m22:21:34.068802 [debug] [Thread-1 (]: Began compiling node test.retail.unique_fact_sales_order_id.27d0b5b8b9
+[0m22:21:34.075352 [debug] [Thread-1 (]: Writing injected SQL for node "test.retail.unique_fact_sales_order_id.27d0b5b8b9"
+[0m22:21:34.076132 [debug] [Thread-1 (]: Began executing node test.retail.unique_fact_sales_order_id.27d0b5b8b9
+[0m22:21:34.077569 [debug] [Thread-1 (]: Writing runtime sql for node "test.retail.unique_fact_sales_order_id.27d0b5b8b9"
+[0m22:21:34.078348 [debug] [Thread-1 (]: Using duckdb connection "test.retail.unique_fact_sales_order_id.27d0b5b8b9"
+[0m22:21:34.078840 [debug] [Thread-1 (]: On test.retail.unique_fact_sales_order_id.27d0b5b8b9: BEGIN
+[0m22:21:34.079356 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:21:34.080038 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:34.080531 [debug] [Thread-1 (]: Using duckdb connection "test.retail.unique_fact_sales_order_id.27d0b5b8b9"
+[0m22:21:34.081045 [debug] [Thread-1 (]: On test.retail.unique_fact_sales_order_id.27d0b5b8b9: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "test.retail.unique_fact_sales_order_id.27d0b5b8b9"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    order_id as unique_field,
+    count(*) as n_records
+
+from "retail"."dw"."fact_sales"
+where order_id is not null
+group by order_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m22:21:34.082572 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m22:21:34.083926 [debug] [Thread-1 (]: On test.retail.unique_fact_sales_order_id.27d0b5b8b9: ROLLBACK
+[0m22:21:34.084622 [debug] [Thread-1 (]: On test.retail.unique_fact_sales_order_id.27d0b5b8b9: Close
+[0m22:21:34.085316 [info ] [Thread-1 (]: 17 of 18 PASS unique_fact_sales_order_id ....................................... [[32mPASS[0m in 0.02s]
+[0m22:21:34.086116 [debug] [Thread-1 (]: Finished running node test.retail.unique_fact_sales_order_id.27d0b5b8b9
+[0m22:21:34.086643 [debug] [Thread-1 (]: Began running node test.retail.unique_stg_sales_order_id.3cdf3825ee
+[0m22:21:34.087189 [info ] [Thread-1 (]: 18 of 18 START test unique_stg_sales_order_id .................................. [RUN]
+[0m22:21:34.087766 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.retail.unique_fact_sales_order_id.27d0b5b8b9, now test.retail.unique_stg_sales_order_id.3cdf3825ee)
+[0m22:21:34.088259 [debug] [Thread-1 (]: Began compiling node test.retail.unique_stg_sales_order_id.3cdf3825ee
+[0m22:21:34.095566 [debug] [Thread-1 (]: Writing injected SQL for node "test.retail.unique_stg_sales_order_id.3cdf3825ee"
+[0m22:21:34.096430 [debug] [Thread-1 (]: Began executing node test.retail.unique_stg_sales_order_id.3cdf3825ee
+[0m22:21:34.098372 [debug] [Thread-1 (]: Writing runtime sql for node "test.retail.unique_stg_sales_order_id.3cdf3825ee"
+[0m22:21:34.099356 [debug] [Thread-1 (]: Using duckdb connection "test.retail.unique_stg_sales_order_id.3cdf3825ee"
+[0m22:21:34.100019 [debug] [Thread-1 (]: On test.retail.unique_stg_sales_order_id.3cdf3825ee: BEGIN
+[0m22:21:34.100634 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:21:34.102211 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m22:21:34.102823 [debug] [Thread-1 (]: Using duckdb connection "test.retail.unique_stg_sales_order_id.3cdf3825ee"
+[0m22:21:34.103556 [debug] [Thread-1 (]: On test.retail.unique_stg_sales_order_id.3cdf3825ee: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "retail", "target_name": "dev", "node_id": "test.retail.unique_stg_sales_order_id.3cdf3825ee"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    order_id as unique_field,
+    count(*) as n_records
+
+from "retail"."staging"."stg_sales"
+where order_id is not null
+group by order_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m22:21:34.112066 [debug] [Thread-1 (]: SQL status: OK in 0.008 seconds
+[0m22:21:34.114093 [debug] [Thread-1 (]: On test.retail.unique_stg_sales_order_id.3cdf3825ee: ROLLBACK
+[0m22:21:34.114927 [debug] [Thread-1 (]: On test.retail.unique_stg_sales_order_id.3cdf3825ee: Close
+[0m22:21:34.115818 [info ] [Thread-1 (]: 18 of 18 PASS unique_stg_sales_order_id ........................................ [[32mPASS[0m in 0.03s]
+[0m22:21:34.116731 [debug] [Thread-1 (]: Finished running node test.retail.unique_stg_sales_order_id.3cdf3825ee
+[0m22:21:34.118457 [debug] [MainThread]: Using duckdb connection "master"
+[0m22:21:34.118921 [debug] [MainThread]: On master: BEGIN
+[0m22:21:34.119397 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m22:21:34.120119 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m22:21:34.120580 [debug] [MainThread]: On master: COMMIT
+[0m22:21:34.121057 [debug] [MainThread]: Using duckdb connection "master"
+[0m22:21:34.121570 [debug] [MainThread]: On master: COMMIT
+[0m22:21:34.122293 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m22:21:34.123133 [debug] [MainThread]: On master: Close
+[0m22:21:34.123955 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m22:21:34.124685 [debug] [MainThread]: Connection 'test.retail.unique_stg_sales_order_id.3cdf3825ee' was properly closed.
+[0m22:21:34.125404 [info ] [MainThread]: 
+[0m22:21:34.126052 [info ] [MainThread]: Finished running 18 data tests in 0 hours 0 minutes and 0.68 seconds (0.68s).
+[0m22:21:34.129352 [debug] [MainThread]: Command end result
+[0m22:21:34.168347 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/RekDat-Lab/dbt/target/manifest.json
+[0m22:21:34.170795 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/RekDat-Lab/dbt/target/semantic_manifest.json
+[0m22:21:34.172907 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/RekDat-Lab/dbt/target/osi_document.json
+[0m22:21:34.182295 [debug] [MainThread]: Wrote artifact RunExecutionResult to /workspaces/RekDat-Lab/dbt/target/run_results.json
+[0m22:21:34.182756 [info ] [MainThread]: 
+[0m22:21:34.183363 [info ] [MainThread]: [33mCompleted with 1 warning:[0m
+[0m22:21:34.183843 [info ] [MainThread]: 
+[0m22:21:34.184488 [warn ] [MainThread]: [[33mWARNING[0m]: in test not_null_stg_sales_order_date (models/staging/schema.yml)
+[0m22:21:34.185090 [warn ] [MainThread]: [[33mWARNING[0m]: Got 1 result, configured to warn if != 0
+[0m22:21:34.185544 [info ] [MainThread]: 
+[0m22:21:34.186142 [info ] [MainThread]:   compiled code at target/compiled/retail/models/staging/schema.yml/not_null_stg_sales_order_date.sql
+[0m22:21:34.186619 [info ] [MainThread]: 
+[0m22:21:34.187190 [info ] [MainThread]: Done. PASS=17 WARN=1 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=18
+[0m22:21:34.188366 [debug] [MainThread]: Resource report: {"command_name": "test", "command_success": true, "command_wall_clock_time": 2.0389943, "process_in_blocks": "7184", "process_kernel_time": 0.43236, "process_mem_max_rss": "214192", "process_out_blocks": "3320", "process_user_time": 4.920811}
+[0m22:21:34.189107 [debug] [MainThread]: Command `dbt test` succeeded at 22:21:34.188968 after 2.04 seconds
+[0m22:21:34.189585 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x717d15192a50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x717d14131020>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x717d14131180>]}
+[0m22:21:34.190273 [debug] [MainThread]: Flushing usage events
+[0m22:21:35.103035 [debug] [MainThread]: An error was encountered while trying to flush usage events
